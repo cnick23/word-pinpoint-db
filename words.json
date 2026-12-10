@@ -2,6 +2,7 @@
   "easy": [
     {
       "word": "delegate",
+      "part_of_speech": "verb",
       "definition": "To assign a task or responsibility to another person, usually a subordinate.",
       "clues": [
         {
@@ -37,6 +38,7 @@
     },
     {
       "word": "rapport",
+      "part_of_speech": "noun",
       "definition": "A close and harmonious relationship in which people understand each other's feelings or ideas.",
       "clues": [
         {
@@ -72,6 +74,7 @@
     },
     {
       "word": "deadline",
+      "part_of_speech": "noun",
       "definition": "The latest time or date by which something should be completed.",
       "clues": [
         {
@@ -107,6 +110,7 @@
     },
     {
       "word": "proactive",
+      "part_of_speech": "adjective",
       "definition": "Creating or controlling a situation by causing something to happen rather than responding to it after it has happened.",
       "clues": [
         {
@@ -142,6 +146,7 @@
     },
     {
       "word": "feedback",
+      "part_of_speech": "noun",
       "definition": "Information about reactions to a product or a person's performance, used as a basis for improvement.",
       "clues": [
         {
@@ -177,6 +182,7 @@
     },
     {
       "word": "collaborate",
+      "part_of_speech": "verb",
       "definition": "To work jointly on an activity, especially to produce or create something.",
       "clues": [
         {
@@ -212,6 +218,7 @@
     },
     {
       "word": "transparent",
+      "part_of_speech": "adjective",
       "definition": "Open and honest, without secrets or hidden motives.",
       "clues": [
         {
@@ -247,6 +254,7 @@
     },
     {
       "word": "mentor",
+      "part_of_speech": "noun",
       "definition": "An experienced and trusted adviser.",
       "clues": [
         {
@@ -282,6 +290,7 @@
     },
     {
       "word": "brainstorm",
+      "part_of_speech": "verb",
       "definition": "To produce an idea or way of solving a problem by holding a spontaneous group discussion.",
       "clues": [
         {
@@ -317,6 +326,7 @@
     },
     {
       "word": "milestone",
+      "part_of_speech": "noun",
       "definition": "An action or event marking a significant change or stage in development.",
       "clues": [
         {
@@ -352,6 +362,7 @@
     },
     {
       "word": "meeting",
+      "part_of_speech": "noun",
       "definition": "An assembly of people, especially the members of a society or committee, for discussion.",
       "clues": [
         {
@@ -387,6 +398,7 @@
     },
     {
       "word": "boss",
+      "part_of_speech": "noun",
       "definition": "A person in charge of a worker or organization.",
       "clues": [
         {
@@ -422,6 +434,7 @@
     },
     {
       "word": "priority",
+      "part_of_speech": "noun",
       "definition": "A thing that is regarded as more important than another.",
       "clues": [
         {
@@ -457,6 +470,7 @@
     },
     {
       "word": "consensus",
+      "part_of_speech": "noun",
       "definition": "A general agreement among a group of people.",
       "clues": [
         {
@@ -492,6 +506,7 @@
     },
     {
       "word": "accountable",
+      "part_of_speech": "adjective",
       "definition": "Required or expected to justify actions or decisions.",
       "clues": [
         {
@@ -527,6 +542,7 @@
     },
     {
       "word": "agenda",
+      "part_of_speech": "noun",
       "definition": "A list of items to be discussed at a formal meeting.",
       "clues": [
         {
@@ -562,6 +578,7 @@
     },
     {
       "word": "initiative",
+      "part_of_speech": "noun",
       "definition": "The ability to assess and initiate things independently.",
       "clues": [
         {
@@ -597,6 +614,7 @@
     },
     {
       "word": "workflow",
+      "part_of_speech": "noun",
       "definition": "The sequence of processes through which a piece of work passes from initiation to completion.",
       "clues": [
         {
@@ -632,6 +650,7 @@
     },
     {
       "word": "objective",
+      "part_of_speech": "noun",
       "definition": "A thing aimed at or sought; a goal.",
       "clues": [
         {
@@ -667,6 +686,7 @@
     },
     {
       "word": "strategy",
+      "part_of_speech": "noun",
       "definition": "A plan of action or policy designed to achieve a major or overall aim.",
       "clues": [
         {
@@ -702,6 +722,7 @@
     },
     {
       "word": "optimize",
+      "part_of_speech": "verb",
       "definition": "To make the best or most effective use of a situation, opportunity, or resource.",
       "clues": [
         {
@@ -737,6 +758,7 @@
     },
     {
       "word": "benchmark",
+      "part_of_speech": "noun",
       "definition": "A standard or point of reference against which things may be compared or assessed.",
       "clues": [
         {
@@ -772,6 +794,7 @@
     },
     {
       "word": "retention",
+      "part_of_speech": "noun",
       "definition": "The continued possession, use, or control of something — especially employees or customers.",
       "clues": [
         {
@@ -807,6 +830,7 @@
     },
     {
       "word": "alignment",
+      "part_of_speech": "noun",
       "definition": "A position of agreement or alliance between people, departments, or strategies.",
       "clues": [
         {
@@ -842,6 +866,7 @@
     },
     {
       "word": "bandwidth",
+      "part_of_speech": "noun",
       "definition": "The energy or mental capacity required to deal with a situation or workload.",
       "clues": [
         {
@@ -877,6 +902,7 @@
     },
     {
       "word": "onboard",
+      "part_of_speech": "verb",
       "definition": "To integrate a new employee into an organization or familiarize a new customer with a product.",
       "clues": [
         {
@@ -912,6 +938,7 @@
     },
     {
       "word": "integrate",
+      "part_of_speech": "verb",
       "definition": "To combine one thing with another so that they become a whole.",
       "clues": [
         {
@@ -947,6 +974,7 @@
     },
     {
       "word": "clarify",
+      "part_of_speech": "verb",
       "definition": "To make a statement or situation less confused and more comprehensible.",
       "clues": [
         {
@@ -982,6 +1010,7 @@
     },
     {
       "word": "morale",
+      "part_of_speech": "noun",
       "definition": "The confidence, enthusiasm, and discipline of a person or group at a particular time.",
       "clues": [
         {
@@ -1017,6 +1046,7 @@
     },
     {
       "word": "baseline",
+      "part_of_speech": "noun",
       "definition": "A minimum or starting point used for comparisons.",
       "clues": [
         {
@@ -1052,6 +1082,7 @@
     },
     {
       "word": "implement",
+      "part_of_speech": "verb",
       "definition": "To put a decision, plan, or agreement into effect.",
       "clues": [
         {
@@ -1087,6 +1118,7 @@
     },
     {
       "word": "sponsor",
+      "part_of_speech": "noun",
       "definition": "A person or organization that provides funds for a project or activity.",
       "clues": [
         {
@@ -1122,6 +1154,7 @@
     },
     {
       "word": "network",
+      "part_of_speech": "verb",
       "definition": "To interact with other people to exchange information and develop professional contacts.",
       "clues": [
         {
@@ -1157,6 +1190,7 @@
     },
     {
       "word": "turnover",
+      "part_of_speech": "noun",
       "definition": "The rate at which employees leave a workforce and are replaced.",
       "clues": [
         {
@@ -1192,6 +1226,7 @@
     },
     {
       "word": "dynamic",
+      "part_of_speech": "adjective",
       "definition": "Characterized by constant change, activity, or progress.",
       "clues": [
         {
@@ -1227,6 +1262,7 @@
     },
     {
       "word": "invoice",
+      "part_of_speech": "noun",
       "definition": "A list of goods sent or services provided, with a statement of the sum due.",
       "clues": [
         {
@@ -1262,6 +1298,7 @@
     },
     {
       "word": "logistics",
+      "part_of_speech": "noun",
       "definition": "The detailed coordination of a complex operation involving many people, facilities, or supplies.",
       "clues": [
         {
@@ -1297,6 +1334,7 @@
     },
     {
       "word": "empower",
+      "part_of_speech": "verb",
       "definition": "To give someone the authority or power to do something.",
       "clues": [
         {
@@ -1332,6 +1370,7 @@
     },
     {
       "word": "metric",
+      "part_of_speech": "noun",
       "definition": "A system or standard of measurement used to assess performance.",
       "clues": [
         {
@@ -1367,6 +1406,7 @@
     },
     {
       "word": "budget",
+      "part_of_speech": "noun",
       "definition": "An estimate of income and expenditure for a set period of time.",
       "clues": [
         {
@@ -1402,6 +1442,7 @@
     },
     {
       "word": "audit",
+      "part_of_speech": "noun",
       "definition": "An official inspection of an individual's or organization's accounts, typically by an independent body.",
       "clues": [
         {
@@ -1437,6 +1478,7 @@
     },
     {
       "word": "vendor",
+      "part_of_speech": "noun",
       "definition": "A person or company offering something for sale, especially a supplier.",
       "clues": [
         {
@@ -1472,6 +1514,7 @@
     },
     {
       "word": "merger",
+      "part_of_speech": "noun",
       "definition": "A combination of two companies into one.",
       "clues": [
         {
@@ -1507,6 +1550,7 @@
     },
     {
       "word": "vision",
+      "part_of_speech": "noun",
       "definition": "The ability to think about or plan the future with imagination or wisdom.",
       "clues": [
         {
@@ -1542,6 +1586,7 @@
     },
     {
       "word": "update",
+      "part_of_speech": "noun",
       "definition": "A report or briefing containing the most recent information.",
       "clues": [
         {
@@ -1577,6 +1622,7 @@
     },
     {
       "word": "client",
+      "part_of_speech": "noun",
       "definition": "A person or organization using the services of a professional or company.",
       "clues": [
         {
@@ -1612,6 +1658,7 @@
     },
     {
       "word": "profit",
+      "part_of_speech": "noun",
       "definition": "The financial gain made after all expenses have been subtracted from revenue.",
       "clues": [
         {
@@ -1647,6 +1694,7 @@
     },
     {
       "word": "sector",
+      "part_of_speech": "noun",
       "definition": "A distinct area or branch of a national economy or society.",
       "clues": [
         {
@@ -1682,6 +1730,7 @@
     },
     {
       "word": "survey",
+      "part_of_speech": "noun",
       "definition": "A general examination or description, often through a questionnaire.",
       "clues": [
         {
@@ -1717,6 +1766,7 @@
     },
     {
       "word": "output",
+      "part_of_speech": "noun",
       "definition": "The amount of something produced by a person, machine, or industry.",
       "clues": [
         {
@@ -1752,6 +1802,7 @@
     },
     {
       "word": "revenue",
+      "part_of_speech": "noun",
       "definition": "Income, especially when of a company or organization and of a substantial nature.",
       "clues": [
         {
@@ -1787,6 +1838,7 @@
     },
     {
       "word": "product",
+      "part_of_speech": "noun",
       "definition": "An article or substance that is manufactured or refined for sale.",
       "clues": [
         {
@@ -1822,6 +1874,7 @@
     },
     {
       "word": "manager",
+      "part_of_speech": "noun",
       "definition": "A person responsible for controlling or administering an organization or group of staff.",
       "clues": [
         {
@@ -1857,6 +1910,7 @@
     },
     {
       "word": "company",
+      "part_of_speech": "noun",
       "definition": "A commercial business.",
       "clues": [
         {
@@ -1892,6 +1946,7 @@
     },
     {
       "word": "service",
+      "part_of_speech": "noun",
       "definition": "The action of helping or doing work for someone — typically as a professional offering.",
       "clues": [
         {
@@ -1927,6 +1982,7 @@
     },
     {
       "word": "process",
+      "part_of_speech": "noun",
       "definition": "A series of actions or steps taken in order to achieve a particular end.",
       "clues": [
         {
@@ -1962,6 +2018,7 @@
     },
     {
       "word": "capital",
+      "part_of_speech": "noun",
       "definition": "Wealth in the form of money or other assets owned by a person or organization.",
       "clues": [
         {
@@ -1997,6 +2054,7 @@
     },
     {
       "word": "deliver",
+      "part_of_speech": "verb",
       "definition": "To bring and hand over a product, or to provide something promised.",
       "clues": [
         {
@@ -2032,6 +2090,7 @@
     },
     {
       "word": "mission",
+      "part_of_speech": "noun",
       "definition": "The fundamental purpose or assignment of an organization.",
       "clues": [
         {
@@ -2067,6 +2126,7 @@
     },
     {
       "word": "founder",
+      "part_of_speech": "noun",
       "definition": "A person who establishes an institution or settlement.",
       "clues": [
         {
@@ -2102,6 +2162,7 @@
     },
     {
       "word": "culture",
+      "part_of_speech": "noun",
       "definition": "The attitudes and behavior characteristic of a particular social group or organization.",
       "clues": [
         {
@@ -2137,6 +2198,7 @@
     },
     {
       "word": "account",
+      "part_of_speech": "noun",
       "definition": "A client relationship, or a financial record kept on behalf of a party.",
       "clues": [
         {
@@ -2172,6 +2234,7 @@
     },
     {
       "word": "market",
+      "part_of_speech": "noun",
       "definition": "An area or arena in which commercial dealings are conducted.",
       "clues": [
         {
@@ -2207,6 +2270,7 @@
     },
     {
       "word": "launch",
+      "part_of_speech": "verb",
       "definition": "To introduce a new product or publication to the public for the first time.",
       "clues": [
         {
@@ -2242,6 +2306,7 @@
     },
     {
       "word": "retail",
+      "part_of_speech": "noun",
       "definition": "The sale of goods to the public in relatively small quantities.",
       "clues": [
         {
@@ -2277,6 +2342,7 @@
     },
     {
       "word": "supply",
+      "part_of_speech": "noun",
       "definition": "A stock of a resource from which a person or place can be provided with the necessary amount.",
       "clues": [
         {
@@ -2312,6 +2378,7 @@
     },
     {
       "word": "growth",
+      "part_of_speech": "noun",
       "definition": "The process of increasing in physical size, value, or importance.",
       "clues": [
         {
@@ -2347,6 +2414,7 @@
     },
     {
       "word": "leader",
+      "part_of_speech": "noun",
       "definition": "The person who guides or commands a group, organization, or country.",
       "clues": [
         {
@@ -2382,6 +2450,7 @@
     },
     {
       "word": "policy",
+      "part_of_speech": "noun",
       "definition": "A course or principle of action adopted or proposed by a business or individual.",
       "clues": [
         {
@@ -2417,6 +2486,7 @@
     },
     {
       "word": "salary",
+      "part_of_speech": "noun",
       "definition": "A fixed regular payment, typically paid monthly or biweekly.",
       "clues": [
         {
@@ -2452,6 +2522,7 @@
     },
     {
       "word": "resume",
+      "part_of_speech": "noun",
       "definition": "A brief account of a person's education, qualifications, and previous experience.",
       "clues": [
         {
@@ -2487,6 +2558,7 @@
     },
     {
       "word": "hiring",
+      "part_of_speech": "noun",
       "definition": "The act of starting to employ someone or adding personnel to a company.",
       "clues": [
         {
@@ -2522,6 +2594,7 @@
     },
     {
       "word": "career",
+      "part_of_speech": "noun",
       "definition": "An occupation undertaken for a significant period of a person's life and with opportunities for progress.",
       "clues": [
         {
@@ -2557,6 +2630,7 @@
     },
     {
       "word": "branch",
+      "part_of_speech": "noun",
       "definition": "A local office or establishment of a large business or organization.",
       "clues": [
         {
@@ -2592,6 +2666,7 @@
     },
     {
       "word": "tenure",
+      "part_of_speech": "noun",
       "definition": "The conditions under which an office is held, or the period during which a position is held.",
       "clues": [
         {
@@ -2627,6 +2702,7 @@
     },
     {
       "word": "execute",
+      "part_of_speech": "verb",
       "definition": "To carry out or put into effect a plan, order, or course of action.",
       "clues": [
         {
@@ -2662,6 +2738,7 @@
     },
     {
       "word": "analyze",
+      "part_of_speech": "verb",
       "definition": "To examine methodically and in detail the constitution or structure of something.",
       "clues": [
         {
@@ -2697,6 +2774,7 @@
     },
     {
       "word": "convert",
+      "part_of_speech": "verb",
       "definition": "To change the form, character, or function of something — or to turn a lead into a customer.",
       "clues": [
         {
@@ -2732,6 +2810,7 @@
     },
     {
       "word": "compile",
+      "part_of_speech": "verb",
       "definition": "To produce something, especially a list or report, by assembling information from other sources.",
       "clues": [
         {
@@ -2767,6 +2846,7 @@
     },
     {
       "word": "utilize",
+      "part_of_speech": "verb",
       "definition": "To make practical and effective use of something.",
       "clues": [
         {
@@ -2802,6 +2882,7 @@
     },
     {
       "word": "sustain",
+      "part_of_speech": "verb",
       "definition": "To strengthen or support, or to cause something to continue for an extended period.",
       "clues": [
         {
@@ -2837,6 +2918,7 @@
     },
     {
       "word": "extract",
+      "part_of_speech": "verb",
       "definition": "To remove or take out, especially by effort, or to derive specific information from a source.",
       "clues": [
         {
@@ -2872,6 +2954,7 @@
     },
     {
       "word": "resolve",
+      "part_of_speech": "verb",
       "definition": "To settle or find a solution to a problem, dispute, or contentious matter.",
       "clues": [
         {
@@ -2907,6 +2990,7 @@
     },
     {
       "word": "review",
+      "part_of_speech": "noun",
       "definition": "A formal assessment or examination of something with the possibility of instituting change.",
       "clues": [
         {
@@ -2942,6 +3026,7 @@
     },
     {
       "word": "office",
+      "part_of_speech": "noun",
       "definition": "A room, set of rooms, or building used as a place for commercial or professional work.",
       "clues": [
         {
@@ -2977,6 +3062,7 @@
     },
     {
       "word": "email",
+      "part_of_speech": "noun",
       "definition": "Messages distributed by electronic means from one computer user to another.",
       "clues": [
         {
@@ -3012,6 +3098,7 @@
     },
     {
       "word": "report",
+      "part_of_speech": "noun",
       "definition": "A spoken or written account of something that one has observed, heard, done, or investigated.",
       "clues": [
         {
@@ -3047,6 +3134,7 @@
     },
     {
       "word": "project",
+      "part_of_speech": "noun",
       "definition": "An individual or collaborative enterprise that is carefully planned to achieve a particular aim.",
       "clues": [
         {
@@ -3082,6 +3170,7 @@
     },
     {
       "word": "schedule",
+      "part_of_speech": "noun",
       "definition": "A plan for carrying out a process or procedure, with lists of intended events and times.",
       "clues": [
         {
@@ -3117,6 +3206,7 @@
     },
     {
       "word": "payment",
+      "part_of_speech": "noun",
       "definition": "The action or process of paying someone or something.",
       "clues": [
         {
@@ -3152,6 +3242,7 @@
     },
     {
       "word": "discount",
+      "part_of_speech": "noun",
       "definition": "A deduction from the usual cost of something.",
       "clues": [
         {
@@ -3187,6 +3278,7 @@
     },
     {
       "word": "finance",
+      "part_of_speech": "noun",
       "definition": "The management of large amounts of money, especially by governments or large companies.",
       "clues": [
         {
@@ -3222,6 +3314,7 @@
     },
     {
       "word": "message",
+      "part_of_speech": "noun",
       "definition": "A communication sent to or left for a recipient, or the central idea a brand conveys.",
       "clues": [
         {
@@ -3257,6 +3350,7 @@
     },
     {
       "word": "success",
+      "part_of_speech": "noun",
       "definition": "The accomplishment of an aim or purpose.",
       "clues": [
         {
@@ -3292,6 +3386,7 @@
     },
     {
       "word": "interview",
+      "part_of_speech": "noun",
       "definition": "A formal meeting in which one or more persons question, consult, or evaluate another person.",
       "clues": [
         {
@@ -3327,6 +3422,7 @@
     },
     {
       "word": "training",
+      "part_of_speech": "noun",
       "definition": "The action of teaching a person a particular skill or type of behavior.",
       "clues": [
         {
@@ -3362,6 +3458,7 @@
     },
     {
       "word": "document",
+      "part_of_speech": "noun",
       "definition": "A piece of written, printed, or electronic matter that provides information or evidence.",
       "clues": [
         {
@@ -3397,6 +3494,7 @@
     },
     {
       "word": "factory",
+      "part_of_speech": "noun",
       "definition": "A building or group of buildings where goods are manufactured or assembled chiefly by machine.",
       "clues": [
         {
@@ -3432,6 +3530,7 @@
     },
     {
       "word": "import",
+      "part_of_speech": "verb",
       "definition": "To bring goods or services into a country from abroad for sale.",
       "clues": [
         {
@@ -3467,6 +3566,7 @@
     },
     {
       "word": "export",
+      "part_of_speech": "verb",
       "definition": "To send goods or services to another country for sale.",
       "clues": [
         {
@@ -3502,6 +3602,7 @@
     },
     {
       "word": "design",
+      "part_of_speech": "noun",
       "definition": "A plan or drawing produced to show the look and function or workings of an object before it is built.",
       "clues": [
         {
@@ -3537,6 +3638,7 @@
     },
     {
       "word": "balance",
+      "part_of_speech": "noun",
       "definition": "An even distribution of weight, or a condition in which different elements are equal or in the correct proportions.",
       "clues": [
         {
@@ -3572,6 +3674,7 @@
     },
     {
       "word": "loss",
+      "part_of_speech": "noun",
       "definition": "An amount of money lost by a business or organization.",
       "clues": [
         {
@@ -3607,6 +3710,7 @@
     },
     {
       "word": "margin",
+      "part_of_speech": "noun",
       "definition": "The difference between the cost of buying or producing something and the price that it is sold for.",
       "clues": [
         {
@@ -3642,6 +3746,7 @@
     },
     {
       "word": "tax",
+      "part_of_speech": "noun",
       "definition": "A compulsory contribution to state revenue, levied by the government on workers' income and business profits.",
       "clues": [
         {
@@ -3677,6 +3782,7 @@
     },
     {
       "word": "plan",
+      "part_of_speech": "noun",
       "definition": "A detailed proposal for doing or achieving something.",
       "clues": [
         {
@@ -3712,6 +3818,7 @@
     },
     {
       "word": "goal",
+      "part_of_speech": "noun",
       "definition": "The object of a person's ambition or effort; an aim or desired result.",
       "clues": [
         {
@@ -3747,6 +3854,7 @@
     },
     {
       "word": "skill",
+      "part_of_speech": "noun",
       "definition": "The ability to do something well.",
       "clues": [
         {
@@ -3782,6 +3890,7 @@
     },
     {
       "word": "bonus",
+      "part_of_speech": "noun",
       "definition": "An amount of money added to wages on a seasonal basis or as a reward for good performance.",
       "clues": [
         {
@@ -3817,6 +3926,7 @@
     },
     {
       "word": "team",
+      "part_of_speech": "noun",
       "definition": "Two or more people working together.",
       "clues": [
         {
@@ -3852,6 +3962,7 @@
     },
     {
       "word": "shift",
+      "part_of_speech": "noun",
       "definition": "A scheduled period of time during which a person works.",
       "clues": [
         {
@@ -3887,6 +3998,7 @@
     },
     {
       "word": "target",
+      "part_of_speech": "noun",
       "definition": "An objective or result towards which efforts are directed.",
       "clues": [
         {
@@ -3922,6 +4034,7 @@
     },
     {
       "word": "brand",
+      "part_of_speech": "noun",
       "definition": "A type of product manufactured by a particular company under a particular name.",
       "clues": [
         {
@@ -3957,6 +4070,7 @@
     },
     {
       "word": "cost",
+      "part_of_speech": "noun",
       "definition": "An amount that has to be paid or spent to buy or obtain something.",
       "clues": [
         {
@@ -3992,6 +4106,7 @@
     },
     {
       "word": "firm",
+      "part_of_speech": "noun",
       "definition": "A business concern, especially one involving a partnership of two or more people.",
       "clues": [
         {
@@ -4027,6 +4142,7 @@
     },
     {
       "word": "fund",
+      "part_of_speech": "noun",
       "definition": "A sum of money saved or made available for a particular purpose.",
       "clues": [
         {
@@ -4062,6 +4178,7 @@
     },
     {
       "word": "deal",
+      "part_of_speech": "noun",
       "definition": "An agreement entered into by two or more parties for their mutual benefit.",
       "clues": [
         {
@@ -4097,6 +4214,7 @@
     },
     {
       "word": "risk",
+      "part_of_speech": "noun",
       "definition": "A situation involving exposure to danger or financial loss.",
       "clues": [
         {
@@ -4132,6 +4250,7 @@
     },
     {
       "word": "pitch",
+      "part_of_speech": "noun",
       "definition": "A speech or act that attempts to persuade someone to buy or do something.",
       "clues": [
         {
@@ -4167,6 +4286,7 @@
     },
     {
       "word": "wage",
+      "part_of_speech": "noun",
       "definition": "A fixed regular payment earned for work or services, typically paid on a daily or weekly basis.",
       "clues": [
         {
@@ -4202,6 +4322,7 @@
     },
     {
       "word": "sale",
+      "part_of_speech": "noun",
       "definition": "The exchange of a commodity for money; the action of selling something.",
       "clues": [
         {
@@ -4237,6 +4358,7 @@
     },
     {
       "word": "hire",
+      "part_of_speech": "verb",
       "definition": "To employ someone for wages.",
       "clues": [
         {
@@ -4272,6 +4394,7 @@
     },
     {
       "word": "lead",
+      "part_of_speech": "noun",
       "definition": "A person or entity that has the interest and authority to purchase a product or service.",
       "clues": [
         {
@@ -4307,6 +4430,7 @@
     },
     {
       "word": "chart",
+      "part_of_speech": "noun",
       "definition": "A sheet of information in the form of a table, graph, or diagram.",
       "clues": [
         {
@@ -4342,6 +4466,7 @@
     },
     {
       "word": "staff",
+      "part_of_speech": "noun",
       "definition": "All the people employed by a particular organization.",
       "clues": [
         {
@@ -4377,6 +4502,7 @@
     },
     {
       "word": "trade",
+      "part_of_speech": "noun",
       "definition": "The action of buying and selling goods and services.",
       "clues": [
         {
@@ -4412,6 +4538,7 @@
     },
     {
       "word": "trend",
+      "part_of_speech": "noun",
       "definition": "A general direction in which something is developing or changing.",
       "clues": [
         {
@@ -4447,6 +4574,7 @@
     },
     {
       "word": "board",
+      "part_of_speech": "noun",
       "definition": "A group of people constituted as the decision-making body of an organization.",
       "clues": [
         {
@@ -4482,6 +4610,7 @@
     },
     {
       "word": "quota",
+      "part_of_speech": "noun",
       "definition": "A fixed share of something that a person or group is entitled to receive or is bound to contribute.",
       "clues": [
         {
@@ -4517,6 +4646,7 @@
     },
     {
       "word": "share",
+      "part_of_speech": "noun",
       "definition": "One of the equal parts into which a company's capital is divided, entitling the holder to a proportion of the profits.",
       "clues": [
         {
@@ -4552,6 +4682,7 @@
     },
     {
       "word": "event",
+      "part_of_speech": "noun",
       "definition": "A planned public or social occasion, often corporate in nature.",
       "clues": [
         {
@@ -4587,6 +4718,7 @@
     },
     {
       "word": "panel",
+      "part_of_speech": "noun",
       "definition": "A small group of people brought together to discuss, investigate, or decide on a particular matter.",
       "clues": [
         {
@@ -4622,6 +4754,7 @@
     },
     {
       "word": "badge",
+      "part_of_speech": "noun",
       "definition": "A distinctive emblem worn as a mark of office, membership, achievement, or licensed employment.",
       "clues": [
         {
@@ -4657,6 +4790,7 @@
     },
     {
       "word": "booth",
+      "part_of_speech": "noun",
       "definition": "A small temporary tent or structure at a market, fair, or exhibition, used for selling goods or providing information.",
       "clues": [
         {
@@ -4692,6 +4826,7 @@
     },
     {
       "word": "venue",
+      "part_of_speech": "noun",
       "definition": "The place where something happens, especially an organized event such as a concert, conference, or sports event.",
       "clues": [
         {
@@ -4727,6 +4862,7 @@
     },
     {
       "word": "buyer",
+      "part_of_speech": "noun",
       "definition": "A person who makes a purchase, especially as a profession for a retail store or corporation.",
       "clues": [
         {
@@ -4762,6 +4898,7 @@
     },
     {
       "word": "owner",
+      "part_of_speech": "noun",
       "definition": "A person who owns something, especially a business or property.",
       "clues": [
         {
@@ -4797,6 +4934,7 @@
     },
     {
       "word": "trust",
+      "part_of_speech": "noun",
       "definition": "Firm belief in the reliability, truth, ability, or strength of someone or something, or a financial arrangement.",
       "clues": [
         {
@@ -4832,6 +4970,7 @@
     },
     {
       "word": "value",
+      "part_of_speech": "noun",
       "definition": "The regard that something is held to deserve; the importance, worth, or usefulness of something.",
       "clues": [
         {
@@ -4867,6 +5006,7 @@
     },
     {
       "word": "scale",
+      "part_of_speech": "verb",
       "definition": "To represent in proportional dimensions, or to grow a business efficiently without a proportional increase in costs.",
       "clues": [
         {
@@ -4902,6 +5042,7 @@
     },
     {
       "word": "phase",
+      "part_of_speech": "noun",
       "definition": "A distinct period or stage in a process of change or development.",
       "clues": [
         {
@@ -4937,6 +5078,7 @@
     },
     {
       "word": "scope",
+      "part_of_speech": "noun",
       "definition": "The extent of the area or subject matter that something deals with or to which it is relevant.",
       "clues": [
         {
@@ -4972,6 +5114,7 @@
     },
     {
       "word": "session",
+      "part_of_speech": "noun",
       "definition": "A period of time devoted to a particular activity or meeting.",
       "clues": [
         {
@@ -5007,6 +5150,7 @@
     },
     {
       "word": "summary",
+      "part_of_speech": "noun",
       "definition": "A brief statement or account of the main points of something.",
       "clues": [
         {
@@ -5042,6 +5186,7 @@
     },
     {
       "word": "feature",
+      "part_of_speech": "noun",
       "definition": "A distinctive attribute or aspect of something.",
       "clues": [
         {
@@ -5077,6 +5222,7 @@
     },
     {
       "word": "outline",
+      "part_of_speech": "noun",
       "definition": "A general description or plan giving the essential features of something but not the detail.",
       "clues": [
         {
@@ -5112,6 +5258,7 @@
     },
     {
       "word": "upgrade",
+      "part_of_speech": "verb",
       "definition": "To raise something to a higher standard, in particular improve equipment or machinery by adding or replacing components.",
       "clues": [
         {
@@ -5147,6 +5294,7 @@
     },
     {
       "word": "propose",
+      "part_of_speech": "verb",
       "definition": "To put forward an idea or plan for consideration or discussion by others.",
       "clues": [
         {
@@ -5182,6 +5330,7 @@
     },
     {
       "word": "install",
+      "part_of_speech": "verb",
       "definition": "To place or fix equipment or machinery in position ready for use, or to load software.",
       "clues": [
         {
@@ -5217,6 +5366,7 @@
     },
     {
       "word": "receipt",
+      "part_of_speech": "noun",
       "definition": "A written acknowledgment that a specified article or sum of money has been received as an exchange.",
       "clues": [
         {
@@ -5252,6 +5402,7 @@
     },
     {
       "word": "task",
+      "part_of_speech": "noun",
       "definition": "A piece of work to be done or undertaken.",
       "clues": [
         {
@@ -5287,6 +5438,7 @@
     },
     {
       "word": "rule",
+      "part_of_speech": "noun",
       "definition": "One of a set of explicit or understood regulations or principles governing conduct.",
       "clues": [
         {
@@ -5322,6 +5474,7 @@
     },
     {
       "word": "job",
+      "part_of_speech": "noun",
       "definition": "A paid position of regular employment.",
       "clues": [
         {
@@ -5357,6 +5510,7 @@
     },
     {
       "word": "duty",
+      "part_of_speech": "noun",
       "definition": "A moral or legal obligation; a responsibility.",
       "clues": [
         {
@@ -5392,6 +5546,7 @@
     },
     {
       "word": "host",
+      "part_of_speech": "verb",
       "definition": "To store a website on a server, or act as the organizer of an event.",
       "clues": [
         {
@@ -5427,6 +5582,7 @@
     },
     {
       "word": "site",
+      "part_of_speech": "noun",
       "definition": "A place where a building is located, or a location connected to the internet.",
       "clues": [
         {
@@ -5462,6 +5618,7 @@
     },
     {
       "word": "tool",
+      "part_of_speech": "noun",
       "definition": "A device or implement, especially one held in the hand, used to carry out a particular function.",
       "clues": [
         {
@@ -5497,6 +5654,7 @@
     },
     {
       "word": "rate",
+      "part_of_speech": "noun",
       "definition": "A measure, quantity, or frequency, typically one measured against some other quantity or measure.",
       "clues": [
         {
@@ -5532,6 +5690,7 @@
     },
     {
       "word": "loan",
+      "part_of_speech": "noun",
       "definition": "A thing that is borrowed, especially a sum of money that is expected to be paid back with interest.",
       "clues": [
         {
@@ -5567,6 +5726,7 @@
     },
     {
       "word": "debt",
+      "part_of_speech": "noun",
       "definition": "Something, typically money, that is owed or due.",
       "clues": [
         {
@@ -5602,6 +5762,7 @@
     },
     {
       "word": "cash",
+      "part_of_speech": "noun",
       "definition": "Money in coins or notes, as distinct from checks, money orders, or credit.",
       "clues": [
         {
@@ -5637,6 +5798,7 @@
     },
     {
       "word": "bank",
+      "part_of_speech": "noun",
       "definition": "A financial establishment that uses money deposited by customers for investment, pays it out when required, makes loans at interest, and exchanges currency.",
       "clues": [
         {
@@ -5672,6 +5834,7 @@
     },
     {
       "word": "guide",
+      "part_of_speech": "noun",
       "definition": "A person or thing that shows the way to others.",
       "clues": [
         {
@@ -5707,6 +5870,7 @@
     },
     {
       "word": "peer",
+      "part_of_speech": "noun",
       "definition": "A person of the same age, status, or ability as another specified person.",
       "clues": [
         {
@@ -5742,6 +5906,7 @@
     },
     {
       "word": "file",
+      "part_of_speech": "noun",
       "definition": "A folder or box for holding loose papers that are typically arranged in a particular order for easy reference.",
       "clues": [
         {
@@ -5777,6 +5942,7 @@
     },
     {
       "word": "copy",
+      "part_of_speech": "noun",
       "definition": "A thing made to be similar or identical to another.",
       "clues": [
         {
@@ -5812,6 +5978,7 @@
     },
     {
       "word": "post",
+      "part_of_speech": "noun",
       "definition": "A piece of writing, image, or other item of content published online.",
       "clues": [
         {
@@ -5847,6 +6014,7 @@
     },
     {
       "word": "base",
+      "part_of_speech": "noun",
       "definition": "The lowest part or edge of something, especially the part on which it rests or is supported.",
       "clues": [
         {
@@ -5882,6 +6050,7 @@
     },
     {
       "word": "data",
+      "part_of_speech": "noun",
       "definition": "Facts and statistics collected together for reference or analysis.",
       "clues": [
         {
@@ -5917,6 +6086,7 @@
     },
     {
       "word": "user",
+      "part_of_speech": "noun",
       "definition": "A person who uses or operates something, especially a computer or other machine.",
       "clues": [
         {
@@ -5952,6 +6122,7 @@
     },
     {
       "word": "test",
+      "part_of_speech": "noun",
       "definition": "A procedure intended to establish the quality, performance, or reliability of something.",
       "clues": [
         {
@@ -5987,6 +6158,7 @@
     },
     {
       "word": "code",
+      "part_of_speech": "noun",
       "definition": "A system of words, letters, figures, or other symbols substituted for other words or letters, or a set of conventions.",
       "clues": [
         {
@@ -6022,6 +6194,7 @@
     },
     {
       "word": "core",
+      "part_of_speech": "noun",
       "definition": "The central and most important part of something.",
       "clues": [
         {
@@ -6057,6 +6230,7 @@
     },
     {
       "word": "link",
+      "part_of_speech": "noun",
       "definition": "A relationship between two things or situations, especially where one thing affects the other.",
       "clues": [
         {
@@ -6092,6 +6266,7 @@
     },
     {
       "word": "form",
+      "part_of_speech": "noun",
       "definition": "A printed document with blank spaces for information to be inserted.",
       "clues": [
         {
@@ -6127,6 +6302,7 @@
     },
     {
       "word": "note",
+      "part_of_speech": "noun",
       "definition": "A brief record of something written down to assist the memory.",
       "clues": [
         {
@@ -6162,6 +6338,7 @@
     },
     {
       "word": "desk",
+      "part_of_speech": "noun",
       "definition": "A piece of furniture with a flat or sloped surface and typically with drawers, at which one can read, write, or do other work.",
       "clues": [
         {
@@ -6197,6 +6374,7 @@
     },
     {
       "word": "sign",
+      "part_of_speech": "verb",
       "definition": "To write one's name on a letter, card, or similar item to identify oneself as the writer or sender.",
       "clues": [
         {
@@ -6232,6 +6410,7 @@
     },
     {
       "word": "call",
+      "part_of_speech": "noun",
       "definition": "A telephone conversation or a request for someone to come.",
       "clues": [
         {
@@ -6267,6 +6446,7 @@
     },
     {
       "word": "send",
+      "part_of_speech": "verb",
       "definition": "To cause to go or be taken to a particular destination; arrange for the delivery of.",
       "clues": [
         {
@@ -6302,6 +6482,7 @@
     },
     {
       "word": "list",
+      "part_of_speech": "noun",
       "definition": "A number of connected items or names written or printed consecutively, typically one below the other.",
       "clues": [
         {
@@ -6337,6 +6518,7 @@
     },
     {
       "word": "join",
+      "part_of_speech": "verb",
       "definition": "To become a member or employee of an organization.",
       "clues": [
         {
@@ -6372,6 +6554,7 @@
     },
     {
       "word": "quit",
+      "part_of_speech": "verb",
       "definition": "To leave a job or place of work permanently.",
       "clues": [
         {
@@ -6407,6 +6590,7 @@
     },
     {
       "word": "brief",
+      "part_of_speech": "noun",
       "definition": "A concise statement or summary.",
       "clues": [
         {
@@ -6442,6 +6626,7 @@
     },
     {
       "word": "draft",
+      "part_of_speech": "noun",
       "definition": "A preliminary version of a piece of writing.",
       "clues": [
         {
@@ -6477,6 +6662,7 @@
     },
     {
       "word": "grade",
+      "part_of_speech": "noun",
       "definition": "A particular level of rank, quality, proficiency, or value.",
       "clues": [
         {
@@ -6512,6 +6698,7 @@
     },
     {
       "word": "mail",
+      "part_of_speech": "verb",
       "definition": "To send a letter or package using the postal system.",
       "clues": [
         {
@@ -6547,6 +6734,7 @@
     },
     {
       "word": "sort",
+      "part_of_speech": "verb",
       "definition": "To arrange items systematically in groups; separate according to type.",
       "clues": [
         {
@@ -6582,6 +6770,7 @@
     },
     {
       "word": "pack",
+      "part_of_speech": "verb",
       "definition": "To fill a suitcase or box with clothes and other items.",
       "clues": [
         {
@@ -6617,6 +6806,7 @@
     },
     {
       "word": "ship",
+      "part_of_speech": "verb",
       "definition": "To transport goods or people on a vessel, train, or truck.",
       "clues": [
         {
@@ -6652,6 +6842,7 @@
     },
     {
       "word": "talk",
+      "part_of_speech": "verb",
       "definition": "To speak in order to give information or express ideas.",
       "clues": [
         {
@@ -6687,6 +6878,7 @@
     },
     {
       "word": "read",
+      "part_of_speech": "verb",
       "definition": "To look at and comprehend the meaning of written or printed matter.",
       "clues": [
         {
@@ -6722,6 +6914,7 @@
     },
     {
       "word": "type",
+      "part_of_speech": "verb",
       "definition": "To write something on a typewriter or computer by pressing the keys.",
       "clues": [
         {
@@ -6757,6 +6950,7 @@
     },
     {
       "word": "scan",
+      "part_of_speech": "verb",
       "definition": "To look at all parts of something quickly, or to convert a document to digital form.",
       "clues": [
         {
@@ -6792,6 +6986,7 @@
     },
     {
       "word": "chat",
+      "part_of_speech": "verb",
       "definition": "To talk in a friendly and informal way.",
       "clues": [
         {
@@ -6827,6 +7022,7 @@
     },
     {
       "word": "page",
+      "part_of_speech": "noun",
       "definition": "One side of a sheet of paper in a collection, or a section of a website.",
       "clues": [
         {
@@ -6862,6 +7058,7 @@
     },
     {
       "word": "text",
+      "part_of_speech": "noun",
       "definition": "A book or other written or printed work, regarded in terms of its content rather than its physical form.",
       "clues": [
         {
@@ -6897,6 +7094,7 @@
     },
     {
       "word": "card",
+      "part_of_speech": "noun",
       "definition": "A piece of thick, stiff paper or thin pasteboard, typically one used to identify a person or make payments.",
       "clues": [
         {
@@ -6932,6 +7130,7 @@
     },
     {
       "word": "meet",
+      "part_of_speech": "verb",
       "definition": "To come into the presence of someone, or to fulfill a requirement or condition.",
       "clues": [
         {
@@ -6967,6 +7166,7 @@
     },
     {
       "word": "bill",
+      "part_of_speech": "noun",
       "definition": "A printed or written statement of the money owed for goods or services.",
       "clues": [
         {
@@ -7002,6 +7202,7 @@
     },
     {
       "word": "pay",
+      "part_of_speech": "verb",
       "definition": "To give money that is due for work done, goods received, or a debt incurred.",
       "clues": [
         {
@@ -7037,6 +7238,7 @@
     },
     {
       "word": "sell",
+      "part_of_speech": "verb",
       "definition": "To hand over something in exchange for money.",
       "clues": [
         {
@@ -7072,6 +7274,7 @@
     },
     {
       "word": "buy",
+      "part_of_speech": "verb",
       "definition": "To obtain in exchange for payment.",
       "clues": [
         {
@@ -7107,6 +7310,7 @@
     },
     {
       "word": "room",
+      "part_of_speech": "noun",
       "definition": "Space that can be occupied, or a part of a building enclosed by walls.",
       "clues": [
         {
@@ -7142,6 +7346,7 @@
     },
     {
       "word": "time",
+      "part_of_speech": "noun",
       "definition": "The indefinite continued progress of existence and events in the past, present, and future.",
       "clues": [
         {
@@ -7177,6 +7382,7 @@
     },
     {
       "word": "help",
+      "part_of_speech": "verb",
       "definition": "To make it easier for someone to do something by offering one's services or resources.",
       "clues": [
         {
@@ -7212,6 +7418,7 @@
     },
     {
       "word": "view",
+      "part_of_speech": "noun",
       "definition": "A particular way of considering or regarding something, or an attitude or opinion.",
       "clues": [
         {
@@ -7247,6 +7454,7 @@
     },
     {
       "word": "show",
+      "part_of_speech": "verb",
       "definition": "To allow or cause something to be visible, or to display.",
       "clues": [
         {
@@ -7282,6 +7490,7 @@
     },
     {
       "word": "name",
+      "part_of_speech": "noun",
       "definition": "A word or set of words by which a person, animal, place, or thing is known, addressed, or referred to.",
       "clues": [
         {
@@ -7317,6 +7526,7 @@
     },
     {
       "word": "date",
+      "part_of_speech": "noun",
       "definition": "The day of the month or year as specified by a number.",
       "clues": [
         {
@@ -7352,6 +7562,7 @@
     },
     {
       "word": "monitor",
+      "part_of_speech": "verb",
       "definition": "To observe and check the progress or quality of something over a period of time.",
       "clues": [
         {
@@ -7387,6 +7598,7 @@
     },
     {
       "word": "pace",
+      "part_of_speech": "noun",
       "definition": "The speed or rate at which something happens or develops.",
       "clues": [
         {
@@ -7422,6 +7634,7 @@
     },
     {
       "word": "sync",
+      "part_of_speech": "verb",
       "definition": "To cause to operate at the same time or rate; short for synchronize.",
       "clues": [
         {
@@ -7457,6 +7670,7 @@
     },
     {
       "word": "poll",
+      "part_of_speech": "noun",
       "definition": "The process of voting in an election, or a record of people's opinions.",
       "clues": [
         {
@@ -7492,6 +7706,7 @@
     },
     {
       "word": "deck",
+      "part_of_speech": "noun",
       "definition": "A collection of slides presented sequentially to an audience.",
       "clues": [
         {
@@ -7527,6 +7742,7 @@
     },
     {
       "word": "icon",
+      "part_of_speech": "noun",
       "definition": "A representative symbol, especially a graphic on a computer screen.",
       "clues": [
         {
@@ -7562,6 +7778,7 @@
     },
     {
       "word": "load",
+      "part_of_speech": "noun",
       "definition": "A heavy or bulky thing that is being carried or is about to be carried; the amount of work to be done.",
       "clues": [
         {
@@ -7597,6 +7814,7 @@
     },
     {
       "word": "node",
+      "part_of_speech": "noun",
       "definition": "A point in a network or diagram at which lines or pathways intersect or branch.",
       "clues": [
         {
@@ -7632,6 +7850,7 @@
     },
     {
       "word": "rank",
+      "part_of_speech": "noun",
       "definition": "A position in the hierarchy of the armed forces, or a level in a grading system.",
       "clues": [
         {
@@ -7667,6 +7886,7 @@
     },
     {
       "word": "pass",
+      "part_of_speech": "verb",
       "definition": "To go past, or to be successful in a test or course.",
       "clues": [
         {
@@ -7702,6 +7922,7 @@
     },
     {
       "word": "draw",
+      "part_of_speech": "verb",
       "definition": "To produce a picture or diagram by making lines, or to pull or attract.",
       "clues": [
         {
@@ -7737,6 +7958,7 @@
     },
     {
       "word": "fill",
+      "part_of_speech": "verb",
       "definition": "To put someone or something into an empty space so that it is full.",
       "clues": [
         {
@@ -7772,6 +7994,7 @@
     },
     {
       "word": "edit",
+      "part_of_speech": "verb",
       "definition": "To prepare written material for publication by correcting, condensing, or otherwise modifying it.",
       "clues": [
         {
@@ -7807,6 +8030,7 @@
     },
     {
       "word": "price",
+      "part_of_speech": "noun",
       "definition": "The amount of money expected, required, or given in payment for something.",
       "clues": [
         {
@@ -7842,6 +8066,7 @@
     },
     {
       "word": "bond",
+      "part_of_speech": "noun",
       "definition": "An agreement with legal force, a fixed income instrument, or a strong connection.",
       "clues": [
         {
@@ -7877,6 +8102,7 @@
     },
     {
       "word": "gain",
+      "part_of_speech": "noun",
       "definition": "An increase in wealth or resources.",
       "clues": [
         {
@@ -7912,6 +8138,7 @@
     },
     {
       "word": "unit",
+      "part_of_speech": "noun",
       "definition": "An individual thing or person regarded as single and complete but which can also form an individual component of a larger or more complex whole.",
       "clues": [
         {
@@ -7947,6 +8174,7 @@
     },
     {
       "word": "zone",
+      "part_of_speech": "noun",
       "definition": "An area or stretch of land having a particular characteristic, purpose, or use.",
       "clues": [
         {
@@ -7982,6 +8210,7 @@
     },
     {
       "word": "word",
+      "part_of_speech": "noun",
       "definition": "A single distinct meaningful element of speech or writing, or a promise.",
       "clues": [
         {
@@ -8017,6 +8246,7 @@
     },
     {
       "word": "seat",
+      "part_of_speech": "noun",
       "definition": "A place to sit, or a position as a member of a committee or board.",
       "clues": [
         {
@@ -8052,6 +8282,7 @@
     },
     {
       "word": "crew",
+      "part_of_speech": "noun",
       "definition": "A group of people who work on and operate a ship, aircraft, or project.",
       "clues": [
         {
@@ -8087,6 +8318,7 @@
     },
     {
       "word": "hour",
+      "part_of_speech": "noun",
       "definition": "A period of time equal to a twenty-fourth part of a day and sixty minutes.",
       "clues": [
         {
@@ -8122,6 +8354,7 @@
     },
     {
       "word": "fee",
+      "part_of_speech": "noun",
       "definition": "A payment made to a professional person or to a professional or public body in exchange for advice or services.",
       "clues": [
         {
@@ -8157,6 +8390,7 @@
     },
     {
       "word": "bid",
+      "part_of_speech": "noun",
       "definition": "An offer of a price, especially at an auction or in a competitive market.",
       "clues": [
         {
@@ -8192,6 +8426,7 @@
     },
     {
       "word": "pact",
+      "part_of_speech": "noun",
       "definition": "A formal agreement between individuals or parties.",
       "clues": [
         {
@@ -8227,6 +8462,7 @@
     },
     {
       "word": "quiz",
+      "part_of_speech": "noun",
       "definition": "A test of knowledge, especially a brief, informal test given to students or employees.",
       "clues": [
         {
@@ -8262,6 +8498,7 @@
     },
     {
       "word": "guest",
+      "part_of_speech": "noun",
       "definition": "A person who is invited to visit the home of or take part in a function organized by another.",
       "clues": [
         {
@@ -8297,6 +8534,7 @@
     },
     {
       "word": "cart",
+      "part_of_speech": "noun",
       "definition": "A strong open vehicle, or a digital area where items are held before online checkout.",
       "clues": [
         {
@@ -8332,6 +8570,7 @@
     },
     {
       "word": "rent",
+      "part_of_speech": "verb",
       "definition": "To pay someone for the use of something, typically property, land, or machinery.",
       "clues": [
         {
@@ -8367,6 +8606,7 @@
     },
     {
       "word": "lease",
+      "part_of_speech": "noun",
       "definition": "A contract by which one party conveys land, property, services, etc., to another for a specified time.",
       "clues": [
         {
@@ -8402,6 +8642,7 @@
     },
     {
       "word": "promise",
+      "part_of_speech": "verb",
       "definition": "To assure someone that one will definitely do, give, or arrange something; undertake or declare that an event will happen.",
       "clues": [
         {
@@ -8437,6 +8678,7 @@
     },
     {
       "word": "arrange",
+      "part_of_speech": "verb",
       "definition": "To put things in a neat, attractive, or required order, or to organize an event.",
       "clues": [
         {
@@ -8472,6 +8714,7 @@
     },
     {
       "word": "manage",
+      "part_of_speech": "verb",
       "definition": "To be in charge of; administer and run.",
       "clues": [
         {
@@ -8507,6 +8750,7 @@
     },
     {
       "word": "direct",
+      "part_of_speech": "verb",
       "definition": "To control the operations of; manage or govern.",
       "clues": [
         {
@@ -8542,6 +8786,7 @@
     },
     {
       "word": "handle",
+      "part_of_speech": "verb",
       "definition": "To manage a situation or problem.",
       "clues": [
         {
@@ -8577,6 +8822,7 @@
     },
     {
       "word": "examine",
+      "part_of_speech": "verb",
       "definition": "To inspect someone or something in detail to determine their nature or condition.",
       "clues": [
         {
@@ -8612,6 +8858,7 @@
     },
     {
       "word": "coach",
+      "part_of_speech": "verb",
       "definition": "To train or instruct a team or player.",
       "clues": [
         {
@@ -8647,6 +8894,7 @@
     },
     {
       "word": "plant",
+      "part_of_speech": "noun",
       "definition": "A place where an industrial or manufacturing process takes place.",
       "clues": [
         {
@@ -8682,6 +8930,7 @@
     },
     {
       "word": "fleet",
+      "part_of_speech": "noun",
       "definition": "A number of vehicles or aircraft operating together or under the same ownership.",
       "clues": [
         {
@@ -8717,6 +8966,7 @@
     },
     {
       "word": "craft",
+      "part_of_speech": "verb",
       "definition": "To exercise skill in making something.",
       "clues": [
         {
@@ -8752,6 +9002,7 @@
     },
     {
       "word": "slide",
+      "part_of_speech": "noun",
       "definition": "A single image or page in a presentation.",
       "clues": [
         {
@@ -8787,6 +9038,7 @@
     },
     {
       "word": "route",
+      "part_of_speech": "noun",
       "definition": "A way or course taken in getting from a starting point to a destination.",
       "clues": [
         {
@@ -8822,6 +9074,7 @@
     },
     {
       "word": "store",
+      "part_of_speech": "noun",
       "definition": "A place where things are kept for future use or sale.",
       "clues": [
         {
@@ -8857,6 +9110,7 @@
     },
     {
       "word": "chain",
+      "part_of_speech": "noun",
       "definition": "A group of establishments owned by the same company.",
       "clues": [
         {
@@ -8892,6 +9146,7 @@
     },
     {
       "word": "spend",
+      "part_of_speech": "noun",
       "definition": "An amount of money paid out for a particular purpose.",
       "clues": [
         {
@@ -8927,6 +9182,7 @@
     },
     {
       "word": "waste",
+      "part_of_speech": "noun",
       "definition": "Material that is not wanted or the unusable remains of something.",
       "clues": [
         {
@@ -8962,6 +9218,7 @@
     },
     {
       "word": "fraud",
+      "part_of_speech": "noun",
       "definition": "Wrongful or criminal deception intended to result in financial or personal gain.",
       "clues": [
         {
@@ -8997,6 +9254,7 @@
     },
     {
       "word": "theft",
+      "part_of_speech": "noun",
       "definition": "The action or crime of stealing.",
       "clues": [
         {
@@ -9032,6 +9290,7 @@
     },
     {
       "word": "guard",
+      "part_of_speech": "verb",
       "definition": "To watch over in order to protect or control.",
       "clues": [
         {
@@ -9067,6 +9326,7 @@
     },
     {
       "word": "wire",
+      "part_of_speech": "verb",
       "definition": "To transfer money from one bank account to another using an electronic network.",
       "clues": [
         {
@@ -9102,6 +9362,7 @@
     },
     {
       "word": "safe",
+      "part_of_speech": "noun",
       "definition": "A strong fireproof cabinet with a complex lock, used for the storage of valuables.",
       "clues": [
         {
@@ -9137,6 +9398,7 @@
     },
     {
       "word": "lock",
+      "part_of_speech": "verb",
       "definition": "To fasten or secure something with a key or a digital code.",
       "clues": [
         {
@@ -9172,6 +9434,7 @@
     },
     {
       "word": "rush",
+      "part_of_speech": "verb",
       "definition": "To move, act, or progress with urgent haste.",
       "clues": [
         {
@@ -9207,6 +9470,7 @@
     },
     {
       "word": "peak",
+      "part_of_speech": "noun",
       "definition": "The point of highest activity, quality, or achievement.",
       "clues": [
         {
@@ -9242,6 +9506,7 @@
     },
     {
       "word": "bulk",
+      "part_of_speech": "noun",
       "definition": "The mass or magnitude of something large, or a large quantity.",
       "clues": [
         {
@@ -9277,6 +9542,7 @@
     },
     {
       "word": "line",
+      "part_of_speech": "noun",
       "definition": "A range of commercial goods, or a sequence of operations in a factory.",
       "clues": [
         {
@@ -9312,6 +9578,7 @@
     },
     {
       "word": "mark",
+      "part_of_speech": "noun",
       "definition": "A visible impression or symbol, or a target to be reached.",
       "clues": [
         {
@@ -9347,6 +9614,7 @@
     },
     {
       "word": "hold",
+      "part_of_speech": "verb",
       "definition": "To keep or sustain, or to arrange and take part in a meeting.",
       "clues": [
         {
@@ -9382,6 +9650,7 @@
     },
     {
       "word": "fold",
+      "part_of_speech": "verb",
       "definition": "To bend something over on itself, or for an enterprise to cease operating due to financial ruin.",
       "clues": [
         {
@@ -9417,6 +9686,7 @@
     },
     {
       "word": "seal",
+      "part_of_speech": "verb",
       "definition": "To conclude, establish, or secure something definitively.",
       "clues": [
         {
@@ -9452,6 +9722,7 @@
     },
     {
       "word": "vault",
+      "part_of_speech": "noun",
       "definition": "A secure room in a bank in which valuables are stored.",
       "clues": [
         {
@@ -9487,6 +9758,7 @@
     },
     {
       "word": "crop",
+      "part_of_speech": "noun",
       "definition": "A cultivated plant that is grown as food, or a group of people appearing at one time.",
       "clues": [
         {
@@ -9522,6 +9794,7 @@
     },
     {
       "word": "work",
+      "part_of_speech": "noun",
       "definition": "Activity involving mental or physical effort done in order to achieve a purpose or result.",
       "clues": [
         {
@@ -9559,6 +9832,7 @@
   "medium": [
     {
       "word": "acumen",
+      "part_of_speech": "noun",
       "definition": "The ability to make good judgments and quick decisions, typically in a particular domain.",
       "clues": [
         {
@@ -9594,6 +9868,7 @@
     },
     {
       "word": "candor",
+      "part_of_speech": "noun",
       "definition": "The quality of being open and honest in expression.",
       "clues": [
         {
@@ -9629,6 +9904,7 @@
     },
     {
       "word": "diligent",
+      "part_of_speech": "adjective",
       "definition": "Having or showing care and conscientiousness in one's work or duties.",
       "clues": [
         {
@@ -9664,6 +9940,7 @@
     },
     {
       "word": "leverage",
+      "part_of_speech": "verb",
       "definition": "To use something you already have in order to achieve something new or better.",
       "clues": [
         {
@@ -9699,6 +9976,7 @@
     },
     {
       "word": "synergy",
+      "part_of_speech": "noun",
       "definition": "The interaction or cooperation of two or more organizations or agents to produce a combined effect greater than the sum of their separate effects.",
       "clues": [
         {
@@ -9734,6 +10012,7 @@
     },
     {
       "word": "provisional",
+      "part_of_speech": "adjective",
       "definition": "Arranged or existing for the present, possibly to be changed later.",
       "clues": [
         {
@@ -9769,6 +10048,7 @@
     },
     {
       "word": "articulate",
+      "part_of_speech": "adjective",
       "definition": "Having or showing the ability to speak fluently and coherently.",
       "clues": [
         {
@@ -9804,6 +10084,7 @@
     },
     {
       "word": "discerning",
+      "part_of_speech": "adjective",
       "definition": "Having or showing good judgment and perceptive insight.",
       "clues": [
         {
@@ -9839,6 +10120,7 @@
     },
     {
       "word": "forthright",
+      "part_of_speech": "adjective",
       "definition": "Direct and outspoken; straightforward and honest.",
       "clues": [
         {
@@ -9874,6 +10156,7 @@
     },
     {
       "word": "lucid",
+      "part_of_speech": "adjective",
       "definition": "Expressed clearly and easy to understand.",
       "clues": [
         {
@@ -9909,6 +10192,7 @@
     },
     {
       "word": "tactful",
+      "part_of_speech": "adjective",
       "definition": "Having or showing a sense of what is fitting and considerate in dealing with others.",
       "clues": [
         {
@@ -9944,6 +10228,7 @@
     },
     {
       "word": "astute",
+      "part_of_speech": "adjective",
       "definition": "Having or showing an ability to accurately assess situations or people and turn this to one's advantage.",
       "clues": [
         {
@@ -9979,6 +10264,7 @@
     },
     {
       "word": "prudent",
+      "part_of_speech": "adjective",
       "definition": "Acting with or showing care and thought for the future.",
       "clues": [
         {
@@ -10014,6 +10300,7 @@
     },
     {
       "word": "mitigate",
+      "part_of_speech": "verb",
       "definition": "To make something bad less severe, serious, or painful.",
       "clues": [
         {
@@ -10049,6 +10336,7 @@
     },
     {
       "word": "cohesion",
+      "part_of_speech": "noun",
       "definition": "The action or fact of forming a united whole.",
       "clues": [
         {
@@ -10084,6 +10372,7 @@
     },
     {
       "word": "paradigm",
+      "part_of_speech": "noun",
       "definition": "A typical example or pattern of something; a model.",
       "clues": [
         {
@@ -10119,6 +10408,7 @@
     },
     {
       "word": "feasible",
+      "part_of_speech": "adjective",
       "definition": "Possible to do easily or conveniently.",
       "clues": [
         {
@@ -10154,6 +10444,7 @@
     },
     {
       "word": "lucrative",
+      "part_of_speech": "adjective",
       "definition": "Producing a great deal of profit.",
       "clues": [
         {
@@ -10189,6 +10480,7 @@
     },
     {
       "word": "tangible",
+      "part_of_speech": "adjective",
       "definition": "Perceptible by touch; clear and definite; real.",
       "clues": [
         {
@@ -10224,6 +10516,7 @@
     },
     {
       "word": "expedite",
+      "part_of_speech": "verb",
       "definition": "To make an action or process happen sooner or be accomplished more quickly.",
       "clues": [
         {
@@ -10259,6 +10552,7 @@
     },
     {
       "word": "catalyst",
+      "part_of_speech": "noun",
       "definition": "A person or thing that precipitates an event or change.",
       "clues": [
         {
@@ -10294,6 +10588,7 @@
     },
     {
       "word": "pivot",
+      "part_of_speech": "verb",
       "definition": "To modify a business strategy rapidly in order to adapt to changes in the market.",
       "clues": [
         {
@@ -10329,6 +10624,7 @@
     },
     {
       "word": "oversight",
+      "part_of_speech": "noun",
       "definition": "The action of overseeing something, or an unintentional failure to notice or do something.",
       "clues": [
         {
@@ -10364,6 +10660,7 @@
     },
     {
       "word": "friction",
+      "part_of_speech": "noun",
       "definition": "Conflict or animosity caused by a clash of wills, temperaments, or inefficient processes.",
       "clues": [
         {
@@ -10399,6 +10696,7 @@
     },
     {
       "word": "holistic",
+      "part_of_speech": "adjective",
       "definition": "Characterized by the belief that the parts of something are interconnected and can be explained only by reference to the whole.",
       "clues": [
         {
@@ -10434,6 +10732,7 @@
     },
     {
       "word": "robust",
+      "part_of_speech": "adjective",
       "definition": "Strong and healthy; vigorous; able to withstand or overcome adverse conditions.",
       "clues": [
         {
@@ -10469,6 +10768,7 @@
     },
     {
       "word": "scalable",
+      "part_of_speech": "adjective",
       "definition": "Able to be scaled or changed in size, particularly referring to a system's ability to handle increased demand.",
       "clues": [
         {
@@ -10504,6 +10804,7 @@
     },
     {
       "word": "siloed",
+      "part_of_speech": "adjective",
       "definition": "Kept isolated in a way that hinders communication and cooperation with other areas.",
       "clues": [
         {
@@ -10539,6 +10840,7 @@
     },
     {
       "word": "traction",
+      "part_of_speech": "noun",
       "definition": "The extent to which a product, idea, or company gains popularity or progress.",
       "clues": [
         {
@@ -10574,6 +10876,7 @@
     },
     {
       "word": "viable",
+      "part_of_speech": "adjective",
       "definition": "Capable of working successfully; feasible.",
       "clues": [
         {
@@ -10609,6 +10912,7 @@
     },
     {
       "word": "parameter",
+      "part_of_speech": "noun",
       "definition": "A numerical or other measurable factor forming one of a set that defines a system or sets the conditions of its operation.",
       "clues": [
         {
@@ -10644,6 +10948,7 @@
     },
     {
       "word": "disparity",
+      "part_of_speech": "noun",
       "definition": "A great difference or inequality.",
       "clues": [
         {
@@ -10679,6 +10984,7 @@
     },
     {
       "word": "compliance",
+      "part_of_speech": "noun",
       "definition": "The action or fact of obeying a wish or command, usually regarding laws and rules.",
       "clues": [
         {
@@ -10714,6 +11020,7 @@
     },
     {
       "word": "liability",
+      "part_of_speech": "noun",
       "definition": "The state of being responsible for something, especially by law, or a debt or financial obligation.",
       "clues": [
         {
@@ -10749,6 +11056,7 @@
     },
     {
       "word": "intrinsic",
+      "part_of_speech": "adjective",
       "definition": "Belonging naturally; essential.",
       "clues": [
         {
@@ -10784,6 +11092,7 @@
     },
     {
       "word": "incentive",
+      "part_of_speech": "noun",
       "definition": "A thing that motivates or encourages one to do something.",
       "clues": [
         {
@@ -10819,6 +11128,7 @@
     },
     {
       "word": "arbitrary",
+      "part_of_speech": "adjective",
       "definition": "Based on random choice or personal whim, rather than any reason or system.",
       "clues": [
         {
@@ -10854,6 +11164,7 @@
     },
     {
       "word": "mandate",
+      "part_of_speech": "noun",
       "definition": "An official order or commission to do something.",
       "clues": [
         {
@@ -10889,6 +11200,7 @@
     },
     {
       "word": "fluctuate",
+      "part_of_speech": "verb",
       "definition": "To rise and fall irregularly in number or amount.",
       "clues": [
         {
@@ -10924,6 +11236,7 @@
     },
     {
       "word": "synthesize",
+      "part_of_speech": "verb",
       "definition": "To make something by combining different things, especially information or ideas.",
       "clues": [
         {
@@ -10959,6 +11272,7 @@
     },
     {
       "word": "streamline",
+      "part_of_speech": "verb",
       "definition": "To make an organization or system more efficient and effective by employing faster or simpler working methods.",
       "clues": [
         {
@@ -10994,6 +11308,7 @@
     },
     {
       "word": "empirical",
+      "part_of_speech": "adjective",
       "definition": "Based on, concerned with, or verifiable by observation or experience rather than theory or pure logic.",
       "clues": [
         {
@@ -11029,6 +11344,7 @@
     },
     {
       "word": "qualitative",
+      "part_of_speech": "adjective",
       "definition": "Relating to, measuring, or measured by the quality of something rather than its quantity.",
       "clues": [
         {
@@ -11064,6 +11380,7 @@
     },
     {
       "word": "outsource",
+      "part_of_speech": "verb",
       "definition": "To obtain goods or a service from an outside or foreign supplier, especially in place of an internal source.",
       "clues": [
         {
@@ -11099,6 +11416,7 @@
     },
     {
       "word": "procure",
+      "part_of_speech": "verb",
       "definition": "To obtain something, especially with care or effort.",
       "clues": [
         {
@@ -11134,6 +11452,7 @@
     },
     {
       "word": "implicit",
+      "part_of_speech": "adjective",
       "definition": "Implied though not plainly expressed.",
       "clues": [
         {
@@ -11169,6 +11488,7 @@
     },
     {
       "word": "systemic",
+      "part_of_speech": "adjective",
       "definition": "Relating to a system, especially as opposed to a particular part.",
       "clues": [
         {
@@ -11204,6 +11524,7 @@
     },
     {
       "word": "allocate",
+      "part_of_speech": "verb",
       "definition": "To distribute resources or duties for a particular purpose.",
       "clues": [
         {
@@ -11239,6 +11560,7 @@
     },
     {
       "word": "innovate",
+      "part_of_speech": "verb",
       "definition": "To make changes in something established, especially by introducing new methods, ideas, or products.",
       "clues": [
         {
@@ -11274,6 +11596,7 @@
     },
     {
       "word": "stipulate",
+      "part_of_speech": "verb",
       "definition": "To demand or specify a requirement, typically as part of a bargain or agreement.",
       "clues": [
         {
@@ -11309,6 +11632,7 @@
     },
     {
       "word": "affiliate",
+      "part_of_speech": "noun",
       "definition": "A person or organization officially attached to a larger body.",
       "clues": [
         {
@@ -11344,6 +11668,7 @@
     },
     {
       "word": "versatile",
+      "part_of_speech": "adjective",
       "definition": "Able to adapt or be adapted to many different functions or activities.",
       "clues": [
         {
@@ -11379,6 +11704,7 @@
     },
     {
       "word": "attrition",
+      "part_of_speech": "noun",
       "definition": "The gradual reduction of a workforce by employees leaving and not being replaced rather than by layoffs.",
       "clues": [
         {
@@ -11414,6 +11740,7 @@
     },
     {
       "word": "aggregate",
+      "part_of_speech": "noun",
       "definition": "A whole formed by combining several separate elements.",
       "clues": [
         {
@@ -11449,6 +11776,7 @@
     },
     {
       "word": "tentative",
+      "part_of_speech": "adjective",
       "definition": "Not certain or fixed; provisional.",
       "clues": [
         {
@@ -11484,6 +11812,7 @@
     },
     {
       "word": "redundant",
+      "part_of_speech": "adjective",
       "definition": "Not or no longer needed or useful; superfluous.",
       "clues": [
         {
@@ -11519,6 +11848,7 @@
     },
     {
       "word": "requisite",
+      "part_of_speech": "adjective",
       "definition": "Made necessary by particular circumstances or regulations.",
       "clues": [
         {
@@ -11554,6 +11884,7 @@
     },
     {
       "word": "equitable",
+      "part_of_speech": "adjective",
       "definition": "Fair and impartial.",
       "clues": [
         {
@@ -11589,6 +11920,7 @@
     },
     {
       "word": "alleviate",
+      "part_of_speech": "verb",
       "definition": "To make suffering, deficiency, or a problem less severe.",
       "clues": [
         {
@@ -11624,6 +11956,7 @@
     },
     {
       "word": "criterion",
+      "part_of_speech": "noun",
       "definition": "A principle or standard by which something may be judged or decided.",
       "clues": [
         {
@@ -11659,6 +11992,7 @@
     },
     {
       "word": "deferral",
+      "part_of_speech": "noun",
       "definition": "A postponement of an action or event.",
       "clues": [
         {
@@ -11694,6 +12028,7 @@
     },
     {
       "word": "evaluate",
+      "part_of_speech": "verb",
       "definition": "To form an idea of the amount, number, or value of something; to assess.",
       "clues": [
         {
@@ -11729,6 +12064,7 @@
     },
     {
       "word": "forecast",
+      "part_of_speech": "noun",
       "definition": "A prediction or estimate of future events, especially coming weather or a financial trend.",
       "clues": [
         {
@@ -11764,6 +12100,7 @@
     },
     {
       "word": "momentum",
+      "part_of_speech": "noun",
       "definition": "The impetus gained by a moving object or the driving force gained by the development of a process or course of events.",
       "clues": [
         {
@@ -11799,6 +12136,7 @@
     },
     {
       "word": "dividend",
+      "part_of_speech": "noun",
       "definition": "A sum of money paid regularly by a company to its shareholders out of its profits.",
       "clues": [
         {
@@ -11834,6 +12172,7 @@
     },
     {
       "word": "overhead",
+      "part_of_speech": "noun",
       "definition": "The ongoing administrative expenses of a business which cannot be attributed to any specific business activity, but are still necessary for the business to function.",
       "clues": [
         {
@@ -11869,6 +12208,7 @@
     },
     {
       "word": "variable",
+      "part_of_speech": "noun",
       "definition": "An element, feature, or factor that is liable to vary or change.",
       "clues": [
         {
@@ -11904,6 +12244,7 @@
     },
     {
       "word": "generate",
+      "part_of_speech": "verb",
       "definition": "To cause something, especially an emotion or situation, to arise or come about.",
       "clues": [
         {
@@ -11939,6 +12280,7 @@
     },
     {
       "word": "navigate",
+      "part_of_speech": "verb",
       "definition": "To plan and direct the route or course of a ship, aircraft, or other form of transport, or to guide oneself through a complex situation.",
       "clues": [
         {
@@ -11974,6 +12316,7 @@
     },
     {
       "word": "activate",
+      "part_of_speech": "verb",
       "definition": "To make something active or operative.",
       "clues": [
         {
@@ -12009,6 +12352,7 @@
     },
     {
       "word": "contract",
+      "part_of_speech": "noun",
       "definition": "A written or spoken agreement, especially one concerning employment, sales, or tenancy, that is intended to be enforceable by law.",
       "clues": [
         {
@@ -12044,6 +12388,7 @@
     },
     {
       "word": "prospect",
+      "part_of_speech": "noun",
       "definition": "The possibility or likelihood of some future event occurring, or a potential customer.",
       "clues": [
         {
@@ -12079,6 +12424,7 @@
     },
     {
       "word": "scrutiny",
+      "part_of_speech": "noun",
       "definition": "Critical observation or examination.",
       "clues": [
         {
@@ -12114,6 +12460,7 @@
     },
     {
       "word": "escalate",
+      "part_of_speech": "verb",
       "definition": "To increase rapidly, or to make or become more intense or serious.",
       "clues": [
         {
@@ -12149,6 +12496,7 @@
     },
     {
       "word": "maximize",
+      "part_of_speech": "verb",
       "definition": "To make as large or great as possible.",
       "clues": [
         {
@@ -12184,6 +12532,7 @@
     },
     {
       "word": "capacity",
+      "part_of_speech": "noun",
       "definition": "The maximum amount that something can contain or produce.",
       "clues": [
         {
@@ -12219,6 +12568,7 @@
     },
     {
       "word": "appraise",
+      "part_of_speech": "verb",
       "definition": "To assess the value or quality of something.",
       "clues": [
         {
@@ -12254,6 +12604,7 @@
     },
     {
       "word": "default",
+      "part_of_speech": "noun",
       "definition": "Failure to fulfill an obligation, especially to repay a loan or appear in a court of law.",
       "clues": [
         {
@@ -12289,6 +12640,7 @@
     },
     {
       "word": "segment",
+      "part_of_speech": "noun",
       "definition": "Each of the parts into which something is or may be divided.",
       "clues": [
         {
@@ -12324,6 +12676,7 @@
     },
     {
       "word": "mediate",
+      "part_of_speech": "verb",
       "definition": "To intervene between people in a dispute in order to bring about an agreement or reconciliation.",
       "clues": [
         {
@@ -12359,6 +12712,7 @@
     },
     {
       "word": "endorse",
+      "part_of_speech": "verb",
       "definition": "To declare one's public approval or support of something or someone.",
       "clues": [
         {
@@ -12394,6 +12748,7 @@
     },
     {
       "word": "oversee",
+      "part_of_speech": "verb",
       "definition": "To supervise a person or their work, especially in an official capacity.",
       "clues": [
         {
@@ -12429,6 +12784,7 @@
     },
     {
       "word": "disrupt",
+      "part_of_speech": "verb",
       "definition": "To interrupt an event, activity, or process by causing a disturbance or problem, or to drastically alter a market.",
       "clues": [
         {
@@ -12464,6 +12820,7 @@
     },
     {
       "word": "connect",
+      "part_of_speech": "verb",
       "definition": "To bring together or into contact so that a real or notional link is established.",
       "clues": [
         {
@@ -12499,6 +12856,7 @@
     },
     {
       "word": "negotiate",
+      "part_of_speech": "verb",
       "definition": "To try to reach an agreement or compromise by discussion with others.",
       "clues": [
         {
@@ -12534,6 +12892,7 @@
     },
     {
       "word": "facilitate",
+      "part_of_speech": "verb",
       "definition": "To make an action or process easy or easier.",
       "clues": [
         {
@@ -12569,6 +12928,7 @@
     },
     {
       "word": "inventory",
+      "part_of_speech": "noun",
       "definition": "A complete list of items such as property, goods in stock, or the contents of a building.",
       "clues": [
         {
@@ -12604,6 +12964,7 @@
     },
     {
       "word": "portfolio",
+      "part_of_speech": "noun",
       "definition": "A range of investments held by a person or organization, or a collection of a person's work.",
       "clues": [
         {
@@ -12639,6 +13000,7 @@
     },
     {
       "word": "protocol",
+      "part_of_speech": "noun",
       "definition": "The official procedure or system of rules governing affairs of state or diplomatic occasions, or strict rules of behavior.",
       "clues": [
         {
@@ -12674,6 +13036,7 @@
     },
     {
       "word": "quarterly",
+      "part_of_speech": "adjective",
       "definition": "Produced or occurring once every quarter of a year.",
       "clues": [
         {
@@ -12709,6 +13072,7 @@
     },
     {
       "word": "trademark",
+      "part_of_speech": "noun",
       "definition": "A symbol, word, or words legally registered or established by use as representing a company or product.",
       "clues": [
         {
@@ -12744,6 +13108,7 @@
     },
     {
       "word": "wholesale",
+      "part_of_speech": "noun",
       "definition": "The selling of goods in large quantities to be retailed by others.",
       "clues": [
         {
@@ -12779,6 +13144,7 @@
     },
     {
       "word": "calculate",
+      "part_of_speech": "verb",
       "definition": "To determine the amount or number of something mathematically.",
       "clues": [
         {
@@ -12814,6 +13180,7 @@
     },
     {
       "word": "corporate",
+      "part_of_speech": "adjective",
       "definition": "Relating to a large company or group.",
       "clues": [
         {
@@ -12849,6 +13216,7 @@
     },
     {
       "word": "prototype",
+      "part_of_speech": "noun",
       "definition": "A first, typical or preliminary model of something, especially a machine, from which other forms are developed or copied.",
       "clues": [
         {
@@ -12884,6 +13252,7 @@
     },
     {
       "word": "franchise",
+      "part_of_speech": "noun",
       "definition": "An authorization granted by a government or company to an individual or group enabling them to carry out specified commercial activities.",
       "clues": [
         {
@@ -12919,6 +13288,7 @@
     },
     {
       "word": "inflation",
+      "part_of_speech": "noun",
       "definition": "A general increase in prices and fall in the purchasing value of money.",
       "clues": [
         {
@@ -12954,6 +13324,7 @@
     },
     {
       "word": "promotion",
+      "part_of_speech": "noun",
       "definition": "Activity that supports or provides active encouragement for the furtherance of a cause, venture, or aim, or advancement in rank.",
       "clues": [
         {
@@ -12989,6 +13360,7 @@
     },
     {
       "word": "freelance",
+      "part_of_speech": "adjective",
       "definition": "Working for different companies at different times rather than being permanently employed by one company.",
       "clues": [
         {
@@ -13024,6 +13396,7 @@
     },
     {
       "word": "diversify",
+      "part_of_speech": "verb",
       "definition": "To make or become more diverse or varied, especially to enlarge a range of products or investments to reduce risk.",
       "clues": [
         {
@@ -13059,6 +13432,7 @@
     },
     {
       "word": "authorize",
+      "part_of_speech": "verb",
       "definition": "To give official permission for or approval to an undertaking or agent.",
       "clues": [
         {
@@ -13094,6 +13468,7 @@
     },
     {
       "word": "depreciate",
+      "part_of_speech": "verb",
       "definition": "To diminish in value over a period of time.",
       "clues": [
         {
@@ -13129,6 +13504,7 @@
     },
     {
       "word": "collateral",
+      "part_of_speech": "noun",
       "definition": "Something pledged as security for repayment of a loan, to be forfeited in the event of a default.",
       "clues": [
         {
@@ -13164,6 +13540,7 @@
     },
     {
       "word": "consolidate",
+      "part_of_speech": "verb",
       "definition": "To combine a number of things into a single more effective or coherent whole.",
       "clues": [
         {
@@ -13199,6 +13576,7 @@
     },
     {
       "word": "terminate",
+      "part_of_speech": "verb",
       "definition": "To bring to an end.",
       "clues": [
         {
@@ -13234,6 +13612,7 @@
     },
     {
       "word": "credential",
+      "part_of_speech": "noun",
       "definition": "A qualification, achievement, personal quality, or aspect of a person's background, typically when used to indicate they are suitable for something.",
       "clues": [
         {
@@ -13269,6 +13648,7 @@
     },
     {
       "word": "reimburse",
+      "part_of_speech": "verb",
       "definition": "To repay a person who has spent or lost money.",
       "clues": [
         {
@@ -13304,6 +13684,7 @@
     },
     {
       "word": "restructure",
+      "part_of_speech": "verb",
       "definition": "To organize differently.",
       "clues": [
         {
@@ -13339,6 +13720,7 @@
     },
     {
       "word": "validate",
+      "part_of_speech": "verb",
       "definition": "To check or prove the validity or accuracy of something.",
       "clues": [
         {
@@ -13374,6 +13756,7 @@
     },
     {
       "word": "calibrate",
+      "part_of_speech": "verb",
       "definition": "To carefully assess, set, or adjust something abstract or precise.",
       "clues": [
         {
@@ -13409,6 +13792,7 @@
     },
     {
       "word": "bottleneck",
+      "part_of_speech": "noun",
       "definition": "A point of congestion or blockage, in particular a stage in a process that causes the entire process to slow down.",
       "clues": [
         {
@@ -13444,6 +13828,7 @@
     },
     {
       "word": "equity",
+      "part_of_speech": "noun",
       "definition": "The value of the shares issued by a company, or the quality of being fair and impartial.",
       "clues": [
         {
@@ -13479,6 +13864,7 @@
     },
     {
       "word": "venture",
+      "part_of_speech": "noun",
       "definition": "A risky or daring journey or undertaking, especially a business enterprise involving financial risk.",
       "clues": [
         {
@@ -13514,6 +13900,7 @@
     },
     {
       "word": "startup",
+      "part_of_speech": "noun",
       "definition": "A newly established business, often in the technology sector.",
       "clues": [
         {
@@ -13549,6 +13936,7 @@
     },
     {
       "word": "commute",
+      "part_of_speech": "noun",
       "definition": "A regular journey of some distance to and from one's place of work.",
       "clues": [
         {
@@ -13584,6 +13972,7 @@
     },
     {
       "word": "subsidiary",
+      "part_of_speech": "noun",
       "definition": "A company controlled by a holding company.",
       "clues": [
         {
@@ -13619,6 +14008,7 @@
     },
     {
       "word": "liquidate",
+      "part_of_speech": "verb",
       "definition": "To wind up the affairs of a company by ascertaining liabilities and apportioning assets, or to convert assets into cash.",
       "clues": [
         {
@@ -13654,6 +14044,7 @@
     },
     {
       "word": "adapt",
+      "part_of_speech": "verb",
       "definition": "To make suitable for a new use or purpose.",
       "clues": [
         {
@@ -13689,6 +14080,7 @@
     },
     {
       "word": "comply",
+      "part_of_speech": "verb",
       "definition": "To act in accordance with a wish or command.",
       "clues": [
         {
@@ -13724,6 +14116,7 @@
     },
     {
       "word": "enforce",
+      "part_of_speech": "verb",
       "definition": "To compel observance of or compliance with a law, rule, or obligation.",
       "clues": [
         {
@@ -13759,6 +14152,7 @@
     },
     {
       "word": "gauge",
+      "part_of_speech": "verb",
       "definition": "To estimate or determine the magnitude, amount, or volume of.",
       "clues": [
         {
@@ -13794,6 +14188,7 @@
     },
     {
       "word": "modify",
+      "part_of_speech": "verb",
       "definition": "To make partial or minor changes to something, typically so as to improve it.",
       "clues": [
         {
@@ -13829,6 +14224,7 @@
     },
     {
       "word": "regulate",
+      "part_of_speech": "verb",
       "definition": "To control or maintain the rate or speed of a machine or process, or govern by rules.",
       "clues": [
         {
@@ -13864,6 +14260,7 @@
     },
     {
       "word": "submit",
+      "part_of_speech": "verb",
       "definition": "To present a proposal, application, or other document to a person or body for consideration.",
       "clues": [
         {
@@ -13899,6 +14296,7 @@
     },
     {
       "word": "track",
+      "part_of_speech": "verb",
       "definition": "To follow the course or trail of someone or something.",
       "clues": [
         {
@@ -13934,6 +14332,7 @@
     },
     {
       "word": "verify",
+      "part_of_speech": "verb",
       "definition": "To make sure or demonstrate that something is true, accurate, or justified.",
       "clues": [
         {
@@ -13969,6 +14368,7 @@
     },
     {
       "word": "yield",
+      "part_of_speech": "verb",
       "definition": "To produce or provide a natural, agricultural, or industrial product, or financial return.",
       "clues": [
         {
@@ -14004,6 +14404,7 @@
     },
     {
       "word": "absorb",
+      "part_of_speech": "verb",
       "definition": "To take in or soak up, or to take over a cost or entity.",
       "clues": [
         {
@@ -14039,6 +14440,7 @@
     },
     {
       "word": "assess",
+      "part_of_speech": "verb",
       "definition": "To evaluate or estimate the nature, ability, or quality of.",
       "clues": [
         {
@@ -14074,6 +14476,7 @@
     },
     {
       "word": "bypass",
+      "part_of_speech": "verb",
       "definition": "To avoid or circumvent an obstacle, person, or process by taking an alternative route.",
       "clues": [
         {
@@ -14109,6 +14512,7 @@
     },
     {
       "word": "deploy",
+      "part_of_speech": "verb",
       "definition": "To bring into effective action or move into position.",
       "clues": [
         {
@@ -14144,6 +14548,7 @@
     },
     {
       "word": "expand",
+      "part_of_speech": "verb",
       "definition": "To become or make larger or more extensive.",
       "clues": [
         {
@@ -14179,6 +14584,7 @@
     },
     {
       "word": "inspect",
+      "part_of_speech": "verb",
       "definition": "To look at someone or something closely, typically to assess their condition or to discover any shortcomings.",
       "clues": [
         {
@@ -14214,6 +14620,7 @@
     },
     {
       "word": "contractor",
+      "part_of_speech": "noun",
       "definition": "A person or company that undertakes a contract to provide materials or labor to perform a service or do a job.",
       "clues": [
         {
@@ -14249,6 +14656,7 @@
     },
     {
       "word": "syndicate",
+      "part_of_speech": "noun",
       "definition": "A group of individuals or organizations combined to promote some common interest.",
       "clues": [
         {
@@ -14284,6 +14692,7 @@
     },
     {
       "word": "apportion",
+      "part_of_speech": "verb",
       "definition": "To divide and allocate.",
       "clues": [
         {
@@ -14319,6 +14728,7 @@
     },
     {
       "word": "safeguard",
+      "part_of_speech": "noun",
       "definition": "A measure taken to protect someone or something or to prevent something undesirable.",
       "clues": [
         {
@@ -14354,6 +14764,7 @@
     },
     {
       "word": "configure",
+      "part_of_speech": "verb",
       "definition": "To shape or put together in a particular form or arrangement.",
       "clues": [
         {
@@ -14389,6 +14800,7 @@
     },
     {
       "word": "blueprint",
+      "part_of_speech": "noun",
       "definition": "A design plan or other technical drawing.",
       "clues": [
         {
@@ -14424,6 +14836,7 @@
     },
     {
       "word": "cultivate",
+      "part_of_speech": "verb",
       "definition": "To try to acquire or develop a quality, sentiment, or skill.",
       "clues": [
         {
@@ -14459,6 +14872,7 @@
     },
     {
       "word": "customize",
+      "part_of_speech": "verb",
       "definition": "To modify something to suit a particular individual or task.",
       "clues": [
         {
@@ -14494,6 +14908,7 @@
     },
     {
       "word": "designate",
+      "part_of_speech": "verb",
       "definition": "To appoint someone to a specified position.",
       "clues": [
         {
@@ -14529,6 +14944,7 @@
     },
     {
       "word": "reconcile",
+      "part_of_speech": "verb",
       "definition": "To make one account consistent with another, or to restore friendly relations between.",
       "clues": [
         {
@@ -14564,6 +14980,7 @@
     },
     {
       "word": "correlate",
+      "part_of_speech": "verb",
       "definition": "To have a mutual relationship or connection, in which one thing affects or depends on another.",
       "clues": [
         {
@@ -14599,6 +15016,7 @@
     },
     {
       "word": "monopolize",
+      "part_of_speech": "verb",
       "definition": "To obtain exclusive possession or control of a trade, commodity, or service.",
       "clues": [
         {
@@ -14634,6 +15052,7 @@
     },
     {
       "word": "amortize",
+      "part_of_speech": "verb",
       "definition": "To gradually write off the initial cost of an asset over a period.",
       "clues": [
         {
@@ -14669,6 +15088,7 @@
     },
     {
       "word": "synergize",
+      "part_of_speech": "verb",
       "definition": "To combine or coordinate the activity of two or more agents to produce a joint effect greater than the sum of their separate effects.",
       "clues": [
         {
@@ -14704,6 +15124,7 @@
     },
     {
       "word": "stabilize",
+      "part_of_speech": "verb",
       "definition": "To make or become unlikely to change, fail, or decline.",
       "clues": [
         {
@@ -14739,6 +15160,7 @@
     },
     {
       "word": "ascertain",
+      "part_of_speech": "verb",
       "definition": "To find something out for certain; make sure of.",
       "clues": [
         {
@@ -14774,6 +15196,7 @@
     },
     {
       "word": "exhibit",
+      "part_of_speech": "verb",
       "definition": "To publicly display a work of art or item of interest in an art gallery or museum or at a trade fair.",
       "clues": [
         {
@@ -14809,6 +15232,7 @@
     },
     {
       "word": "seminar",
+      "part_of_speech": "noun",
       "definition": "A conference or other meeting for discussion or training.",
       "clues": [
         {
@@ -14844,6 +15268,7 @@
     },
     {
       "word": "keynote",
+      "part_of_speech": "noun",
       "definition": "A prevailing tone or central theme, typically one set or introduced at the start of a conference.",
       "clues": [
         {
@@ -14879,6 +15304,7 @@
     },
     {
       "word": "profile",
+      "part_of_speech": "noun",
       "definition": "A short article giving a description of a person or organization, or an outline of characteristics.",
       "clues": [
         {
@@ -14914,6 +15340,7 @@
     },
     {
       "word": "license",
+      "part_of_speech": "noun",
       "definition": "A permit from an authority to own or use something, do a particular thing, or carry on a trade.",
       "clues": [
         {
@@ -14949,6 +15376,7 @@
     },
     {
       "word": "patent",
+      "part_of_speech": "noun",
       "definition": "A government authority or license conferring a right or title for a set period, especially the sole right to exclude others from making, using, or selling an invention.",
       "clues": [
         {
@@ -14984,6 +15412,7 @@
     },
     {
       "word": "subsidy",
+      "part_of_speech": "noun",
       "definition": "A sum of money granted by the government or a public body to assist an industry or business so that the price of a commodity or service may remain low or competitive.",
       "clues": [
         {
@@ -15019,6 +15448,7 @@
     },
     {
       "word": "catalog",
+      "part_of_speech": "noun",
       "definition": "A complete list of items, typically one in alphabetical or other systematic order, often containing descriptions.",
       "clues": [
         {
@@ -15054,6 +15484,7 @@
     },
     {
       "word": "premium",
+      "part_of_speech": "noun",
       "definition": "An amount to be paid for an insurance policy, or a sum added to an ordinary price or charge.",
       "clues": [
         {
@@ -15089,6 +15520,7 @@
     },
     {
       "word": "invest",
+      "part_of_speech": "verb",
       "definition": "To expend money with the expectation of achieving a profit or material result by putting it into financial schemes, shares, or property.",
       "clues": [
         {
@@ -15124,6 +15556,7 @@
     },
     {
       "word": "return",
+      "part_of_speech": "noun",
       "definition": "A profit from an investment.",
       "clues": [
         {
@@ -15159,6 +15592,7 @@
     },
     {
       "word": "gross",
+      "part_of_speech": "adjective",
       "definition": "Without deduction of tax or other contributions; total.",
       "clues": [
         {
@@ -15194,6 +15628,7 @@
     },
     {
       "word": "asset",
+      "part_of_speech": "noun",
       "definition": "A useful or valuable thing, person, or quality; property owned by a person or company, regarded as having value.",
       "clues": [
         {
@@ -15229,6 +15664,7 @@
     },
     {
       "word": "markup",
+      "part_of_speech": "noun",
       "definition": "The amount added to the cost price of goods to cover overhead and profit.",
       "clues": [
         {
@@ -15264,6 +15700,7 @@
     },
     {
       "word": "ledger",
+      "part_of_speech": "noun",
       "definition": "A book or other collection of financial accounts of a particular type.",
       "clues": [
         {
@@ -15299,6 +15736,7 @@
     },
     {
       "word": "index",
+      "part_of_speech": "noun",
       "definition": "An indicator, sign, or measure of something, often used in stock markets.",
       "clues": [
         {
@@ -15334,6 +15772,7 @@
     },
     {
       "word": "proxy",
+      "part_of_speech": "noun",
       "definition": "The authority to represent someone else, especially in voting.",
       "clues": [
         {
@@ -15369,6 +15808,7 @@
     },
     {
       "word": "forum",
+      "part_of_speech": "noun",
       "definition": "A place, meeting, or medium where ideas and views on a particular issue can be exchanged.",
       "clues": [
         {
@@ -15404,6 +15844,7 @@
     },
     {
       "word": "portal",
+      "part_of_speech": "noun",
       "definition": "An internet site providing access or links to other sites.",
       "clues": [
         {
@@ -15439,6 +15880,7 @@
     },
     {
       "word": "layout",
+      "part_of_speech": "noun",
       "definition": "The way in which the parts of something are arranged or laid out.",
       "clues": [
         {
@@ -15474,6 +15916,7 @@
     },
     {
       "word": "offset",
+      "part_of_speech": "verb",
       "definition": "To counteract something by having an opposing force or effect.",
       "clues": [
         {
@@ -15509,6 +15952,7 @@
     },
     {
       "word": "cohort",
+      "part_of_speech": "noun",
       "definition": "A group of people banded together or treated as a group, sharing a common characteristic.",
       "clues": [
         {
@@ -15544,6 +15988,7 @@
     },
     {
       "word": "tariff",
+      "part_of_speech": "noun",
       "definition": "A tax or duty to be paid on a particular class of imports or exports.",
       "clues": [
         {
@@ -15579,6 +16024,7 @@
     },
     {
       "word": "module",
+      "part_of_speech": "noun",
       "definition": "Each of a set of standardized parts or independent units that can be used to construct a more complex structure.",
       "clues": [
         {
@@ -15614,6 +16060,7 @@
     },
     {
       "word": "roster",
+      "part_of_speech": "noun",
       "definition": "A list or plan showing turns of duty or leave for individuals or groups in an organization.",
       "clues": [
         {
@@ -15649,6 +16096,7 @@
     },
     {
       "word": "rubric",
+      "part_of_speech": "noun",
       "definition": "A set of instructions or rules, typically establishing grading criteria or guidelines for an assessment.",
       "clues": [
         {
@@ -15684,6 +16132,7 @@
     },
     {
       "word": "triage",
+      "part_of_speech": "noun",
       "definition": "The assignment of degrees of urgency to decide the order in which a large number of problems or inquiries should be handled.",
       "clues": [
         {
@@ -15719,6 +16168,7 @@
     },
     {
       "word": "orient",
+      "part_of_speech": "verb",
       "definition": "To align or position something relative to the points of a compass or other specified positions.",
       "clues": [
         {
@@ -15754,6 +16204,7 @@
     },
     {
       "word": "access",
+      "part_of_speech": "noun",
       "definition": "The means or opportunity to approach or enter a place.",
       "clues": [
         {
@@ -15789,6 +16240,7 @@
     },
     {
       "word": "method",
+      "part_of_speech": "noun",
       "definition": "A particular form of procedure for accomplishing or approaching something, especially a systematic or established one.",
       "clues": [
         {
@@ -15824,6 +16276,7 @@
     },
     {
       "word": "impact",
+      "part_of_speech": "noun",
       "definition": "A marked effect or influence.",
       "clues": [
         {
@@ -15859,6 +16312,7 @@
     },
     {
       "word": "outcome",
+      "part_of_speech": "noun",
       "definition": "The way a thing turns out; a consequence.",
       "clues": [
         {
@@ -15894,6 +16348,7 @@
     },
     {
       "word": "intent",
+      "part_of_speech": "noun",
       "definition": "Intention or purpose.",
       "clues": [
         {
@@ -15929,6 +16384,7 @@
     },
     {
       "word": "subset",
+      "part_of_speech": "noun",
       "definition": "A part of a larger group of related things.",
       "clues": [
         {
@@ -15964,6 +16420,7 @@
     },
     {
       "word": "domain",
+      "part_of_speech": "noun",
       "definition": "A specified sphere of activity or knowledge, or an area of territory owned.",
       "clues": [
         {
@@ -15999,6 +16456,7 @@
     },
     {
       "word": "format",
+      "part_of_speech": "noun",
       "definition": "The way in which something is arranged or set out.",
       "clues": [
         {
@@ -16034,6 +16492,7 @@
     },
     {
       "word": "aspect",
+      "part_of_speech": "noun",
       "definition": "A particular part or feature of something.",
       "clues": [
         {
@@ -16069,6 +16528,7 @@
     },
     {
       "word": "buffer",
+      "part_of_speech": "noun",
       "definition": "A person or thing that prevents incompatible or antagonistic people or things from coming into contact with or harming each other.",
       "clues": [
         {
@@ -16104,6 +16564,7 @@
     },
     {
       "word": "entity",
+      "part_of_speech": "noun",
       "definition": "A thing with distinct and independent existence.",
       "clues": [
         {
@@ -16139,6 +16600,7 @@
     },
     {
       "word": "filter",
+      "part_of_speech": "noun",
       "definition": "Software that processes data to remove unwanted items, or a device for removing impurities.",
       "clues": [
         {
@@ -16174,6 +16636,7 @@
     },
     {
       "word": "syntax",
+      "part_of_speech": "noun",
       "definition": "The arrangement of words and phrases to create well-formed sentences in a language, or rules in programming.",
       "clues": [
         {
@@ -16209,6 +16672,7 @@
     },
     {
       "word": "thread",
+      "part_of_speech": "noun",
       "definition": "A continuous theme or connected series of messages.",
       "clues": [
         {
@@ -16244,6 +16708,7 @@
     },
     {
       "word": "toggle",
+      "part_of_speech": "noun",
       "definition": "A key or command that toggles between two modes, such as turning something on or off.",
       "clues": [
         {
@@ -16279,6 +16744,7 @@
     },
     {
       "word": "defer",
+      "part_of_speech": "verb",
       "definition": "To put off an action or event to a later time; postpone.",
       "clues": [
         {
@@ -16314,6 +16780,7 @@
     },
     {
       "word": "accrue",
+      "part_of_speech": "verb",
       "definition": "To be received by someone in regular or increasing amounts over time.",
       "clues": [
         {
@@ -16349,6 +16816,7 @@
     },
     {
       "word": "cancel",
+      "part_of_speech": "verb",
       "definition": "To decide that an organized event will not take place, or to annul an agreement.",
       "clues": [
         {
@@ -16384,6 +16852,7 @@
     },
     {
       "word": "amend",
+      "part_of_speech": "verb",
       "definition": "To make minor changes in a text in order to make it fairer, more accurate, or more up-to-date.",
       "clues": [
         {
@@ -16419,6 +16888,7 @@
     },
     {
       "word": "barter",
+      "part_of_speech": "verb",
       "definition": "To exchange goods or services for other goods or services without using money.",
       "clues": [
         {
@@ -16454,6 +16924,7 @@
     },
     {
       "word": "breach",
+      "part_of_speech": "noun",
       "definition": "An act of breaking or failing to observe a law, agreement, or code of conduct.",
       "clues": [
         {
@@ -16489,6 +16960,7 @@
     },
     {
       "word": "clause",
+      "part_of_speech": "noun",
       "definition": "A particular and separate article, stipulation, or proviso in a treaty, bill, or contract.",
       "clues": [
         {
@@ -16524,6 +16996,7 @@
     },
     {
       "word": "deduct",
+      "part_of_speech": "verb",
       "definition": "To subtract or take away an amount or part from a total.",
       "clues": [
         {
@@ -16559,6 +17032,7 @@
     },
     {
       "word": "rebate",
+      "part_of_speech": "noun",
       "definition": "A partial refund to someone who has paid too much money for tax, rent, or a utility.",
       "clues": [
         {
@@ -16594,6 +17068,7 @@
     },
     {
       "word": "retain",
+      "part_of_speech": "verb",
       "definition": "To continue to have something; keep possession of.",
       "clues": [
         {
@@ -16629,6 +17104,7 @@
     },
     {
       "word": "attach",
+      "part_of_speech": "verb",
       "definition": "To fasten or join one thing to another.",
       "clues": [
         {
@@ -16664,6 +17140,7 @@
     },
     {
       "word": "assure",
+      "part_of_speech": "verb",
       "definition": "To tell someone something positively or confidently to dispel any doubts they may have.",
       "clues": [
         {
@@ -16699,6 +17176,7 @@
     },
     {
       "word": "derive",
+      "part_of_speech": "verb",
       "definition": "To obtain something from a specified source.",
       "clues": [
         {
@@ -16734,6 +17212,7 @@
     },
     {
       "word": "exceed",
+      "part_of_speech": "verb",
       "definition": "To go beyond what is allowed or stipulated by a set limit, especially in performance.",
       "clues": [
         {
@@ -16769,6 +17248,7 @@
     },
     {
       "word": "expend",
+      "part_of_speech": "verb",
       "definition": "To spend or use up a resource such as money, time, or energy.",
       "clues": [
         {
@@ -16804,6 +17284,7 @@
     },
     {
       "word": "incur",
+      "part_of_speech": "verb",
       "definition": "To become subject to something unwelcome or unpleasant as a result of one's own behavior or actions.",
       "clues": [
         {
@@ -16839,6 +17320,7 @@
     },
     {
       "word": "approve",
+      "part_of_speech": "verb",
       "definition": "To officially agree to or accept as satisfactory.",
       "clues": [
         {
@@ -16874,6 +17356,7 @@
     },
     {
       "word": "decline",
+      "part_of_speech": "verb",
       "definition": "To politely refuse an invitation or offer, or to become smaller, fewer, or less.",
       "clues": [
         {
@@ -16909,6 +17392,7 @@
     },
     {
       "word": "recruit",
+      "part_of_speech": "verb",
       "definition": "To enlist someone to work in an organization or join a group.",
       "clues": [
         {
@@ -16944,6 +17428,7 @@
     },
     {
       "word": "dismiss",
+      "part_of_speech": "verb",
       "definition": "To order or allow to leave, to discharge from employment, or to treat as unworthy of serious consideration.",
       "clues": [
         {
@@ -16979,6 +17464,7 @@
     },
     {
       "word": "promote",
+      "part_of_speech": "verb",
       "definition": "To advance someone to a higher position or rank, or to support or actively encourage a cause or product.",
       "clues": [
         {
@@ -17014,6 +17500,7 @@
     },
     {
       "word": "demote",
+      "part_of_speech": "verb",
       "definition": "To move someone to a lower position or rank, usually as a punishment.",
       "clues": [
         {
@@ -17049,6 +17536,7 @@
     },
     {
       "word": "partner",
+      "part_of_speech": "verb",
       "definition": "To associate or work together as colleagues or co-investors.",
       "clues": [
         {
@@ -17084,6 +17572,7 @@
     },
     {
       "word": "publish",
+      "part_of_speech": "verb",
       "definition": "To prepare and issue a book, journal, or piece of information for public sale or viewing.",
       "clues": [
         {
@@ -17119,6 +17608,7 @@
     },
     {
       "word": "present",
+      "part_of_speech": "verb",
       "definition": "To show or offer something for others to scrutinize or consider.",
       "clues": [
         {
@@ -17154,6 +17644,7 @@
     },
     {
       "word": "acquire",
+      "part_of_speech": "verb",
       "definition": "To buy or obtain an object or asset for oneself.",
       "clues": [
         {
@@ -17189,6 +17680,7 @@
     },
     {
       "word": "reserve",
+      "part_of_speech": "verb",
       "definition": "To retain or hold something for future use.",
       "clues": [
         {
@@ -17224,6 +17716,7 @@
     },
     {
       "word": "collect",
+      "part_of_speech": "verb",
       "definition": "To bring or gather together a number of things.",
       "clues": [
         {
@@ -17259,6 +17752,7 @@
     },
     {
       "word": "compute",
+      "part_of_speech": "verb",
       "definition": "To calculate or reckon a figure or amount.",
       "clues": [
         {
@@ -17294,6 +17788,7 @@
     },
     {
       "word": "predict",
+      "part_of_speech": "verb",
       "definition": "To say or estimate that a specified thing will happen in the future or will be a consequence of something.",
       "clues": [
         {
@@ -17329,6 +17824,7 @@
     },
     {
       "word": "protect",
+      "part_of_speech": "verb",
       "definition": "To keep safe from harm, injury, or loss.",
       "clues": [
         {
@@ -17364,6 +17860,7 @@
     },
     {
       "word": "operate",
+      "part_of_speech": "verb",
       "definition": "To control the functioning of a machine, process, or system.",
       "clues": [
         {
@@ -17399,6 +17896,7 @@
     },
     {
       "word": "consult",
+      "part_of_speech": "verb",
       "definition": "To seek information or advice from someone with expertise in a particular area.",
       "clues": [
         {
@@ -17434,6 +17932,7 @@
     },
     {
       "word": "measure",
+      "part_of_speech": "verb",
       "definition": "To ascertain the size, amount, or degree of something by using an instrument or standard.",
       "clues": [
         {
@@ -17469,6 +17968,7 @@
     },
     {
       "word": "produce",
+      "part_of_speech": "verb",
       "definition": "To make or manufacture from components or raw materials.",
       "clues": [
         {
@@ -17504,6 +18004,7 @@
     },
     {
       "word": "compete",
+      "part_of_speech": "verb",
       "definition": "To strive to gain or win something by defeating or establishing superiority over others.",
       "clues": [
         {
@@ -17539,6 +18040,7 @@
     },
     {
       "word": "develop",
+      "part_of_speech": "verb",
       "definition": "To grow or cause to grow and become more mature, advanced, or elaborate.",
       "clues": [
         {
@@ -17574,6 +18076,7 @@
     },
     {
       "word": "control",
+      "part_of_speech": "verb",
       "definition": "To determine the behavior or supervise the running of.",
       "clues": [
         {
@@ -17609,6 +18112,7 @@
     },
     {
       "word": "improve",
+      "part_of_speech": "verb",
       "definition": "To make or become better.",
       "clues": [
         {
@@ -17644,6 +18148,7 @@
     },
     {
       "word": "achieve",
+      "part_of_speech": "verb",
       "definition": "To successfully bring about or reach a desired objective or result by effort, skill, or courage.",
       "clues": [
         {
@@ -17679,6 +18184,7 @@
     },
     {
       "word": "discuss",
+      "part_of_speech": "verb",
       "definition": "To talk about something with another person or group of people in order to reach a decision or to exchange ideas.",
       "clues": [
         {
@@ -17714,6 +18220,7 @@
     },
     {
       "word": "prepare",
+      "part_of_speech": "verb",
       "definition": "To make something ready for use or consideration.",
       "clues": [
         {
@@ -17749,6 +18256,7 @@
     },
     {
       "word": "respond",
+      "part_of_speech": "verb",
       "definition": "To say or do something as a reaction to someone or something.",
       "clues": [
         {
@@ -17784,6 +18292,7 @@
     },
     {
       "word": "support",
+      "part_of_speech": "verb",
       "definition": "To give assistance to, especially financially or technically.",
       "clues": [
         {
@@ -17819,6 +18328,7 @@
     },
     {
       "word": "organize",
+      "part_of_speech": "verb",
       "definition": "To arrange into a structured whole; order.",
       "clues": [
         {
@@ -17854,6 +18364,7 @@
     },
     {
       "word": "maintain",
+      "part_of_speech": "verb",
       "definition": "To cause or enable a condition or state of affairs to continue.",
       "clues": [
         {
@@ -17889,6 +18400,7 @@
     },
     {
       "word": "conduct",
+      "part_of_speech": "verb",
       "definition": "To organize and carry out a particular activity.",
       "clues": [
         {
@@ -17924,6 +18436,7 @@
     },
     {
       "word": "panacea",
+      "part_of_speech": "noun",
       "definition": "A solution or remedy for all difficulties or diseases.",
       "clues": [
         {
@@ -17959,6 +18472,7 @@
     },
     {
       "word": "platitude",
+      "part_of_speech": "noun",
       "definition": "A remark or statement, especially one with a moral content, that has been used too often to be interesting or thoughtful.",
       "clues": [
         {
@@ -17994,6 +18508,7 @@
     },
     {
       "word": "prosaic",
+      "part_of_speech": "adjective",
       "definition": "Commonplace; unromantic.",
       "clues": [
         {
@@ -18029,6 +18544,7 @@
     },
     {
       "word": "diatribe",
+      "part_of_speech": "noun",
       "definition": "A forceful and bitter verbal attack against someone or something.",
       "clues": [
         {
@@ -18064,6 +18580,7 @@
     },
     {
       "word": "income",
+      "part_of_speech": "noun",
       "definition": "Money received, especially on a regular basis, for work or through investments.",
       "clues": [
         {
@@ -18099,6 +18616,7 @@
     },
     {
       "word": "intake",
+      "part_of_speech": "noun",
       "definition": "An amount of food, air, or another substance taken into the body, or people taken into an organization.",
       "clues": [
         {
@@ -18134,6 +18652,7 @@
     },
     {
       "word": "engage",
+      "part_of_speech": "verb",
       "definition": "To occupy, attract, or involve someone's interest or attention.",
       "clues": [
         {
@@ -18169,6 +18688,7 @@
     },
     {
       "word": "convey",
+      "part_of_speech": "verb",
       "definition": "To transport or carry to a place, or to make an idea, impression, or feeling known.",
       "clues": [
         {
@@ -18204,6 +18724,7 @@
     },
     {
       "word": "curate",
+      "part_of_speech": "verb",
       "definition": "To select, organize, and present online content, merchandise, or information.",
       "clues": [
         {
@@ -18239,6 +18760,7 @@
     },
     {
       "word": "devise",
+      "part_of_speech": "verb",
       "definition": "To plan or invent a complex procedure, system, or mechanism by careful thought.",
       "clues": [
         {
@@ -18274,6 +18796,7 @@
     },
     {
       "word": "refine",
+      "part_of_speech": "verb",
       "definition": "To improve something by making small changes, in particular make an idea, theory, or method more subtle and accurate.",
       "clues": [
         {
@@ -18309,6 +18832,7 @@
     },
     {
       "word": "revamp",
+      "part_of_speech": "verb",
       "definition": "To give new and improved form, structure, or appearance to something.",
       "clues": [
         {
@@ -18344,6 +18868,7 @@
     },
     {
       "word": "tailor",
+      "part_of_speech": "verb",
       "definition": "To make or adapt for a particular purpose or person.",
       "clues": [
         {
@@ -18379,6 +18904,7 @@
     },
     {
       "word": "deduce",
+      "part_of_speech": "verb",
       "definition": "To arrive at a fact or a conclusion by reasoning; draw as a logical conclusion.",
       "clues": [
         {
@@ -18414,6 +18940,7 @@
     },
     {
       "word": "impart",
+      "part_of_speech": "verb",
       "definition": "To make information known; communicate.",
       "clues": [
         {
@@ -18449,6 +18976,7 @@
     },
     {
       "word": "instill",
+      "part_of_speech": "verb",
       "definition": "To gradually but firmly establish an idea or attitude, especially a desirable one, in a person's mind.",
       "clues": [
         {
@@ -18484,6 +19012,7 @@
     },
     {
       "word": "bolster",
+      "part_of_speech": "verb",
       "definition": "To support or strengthen; prop up.",
       "clues": [
         {
@@ -18519,6 +19048,7 @@
     },
     {
       "word": "harness",
+      "part_of_speech": "verb",
       "definition": "To control and make use of natural resources, especially to produce energy, or to utilize power.",
       "clues": [
         {
@@ -18554,6 +19084,7 @@
     },
     {
       "word": "nurture",
+      "part_of_speech": "verb",
       "definition": "To care for and encourage the growth or development of someone or something.",
       "clues": [
         {
@@ -18589,6 +19120,7 @@
     },
     {
       "word": "outpace",
+      "part_of_speech": "verb",
       "definition": "To go, rise, or improve faster than someone or something else.",
       "clues": [
         {
@@ -18624,6 +19156,7 @@
     },
     {
       "word": "quote",
+      "part_of_speech": "noun",
       "definition": "An estimated price for a particular job or service.",
       "clues": [
         {
@@ -18659,6 +19192,7 @@
     },
     {
       "word": "query",
+      "part_of_speech": "noun",
       "definition": "A question, especially one addressed to an official or organization.",
       "clues": [
         {
@@ -18694,6 +19228,7 @@
     },
     {
       "word": "suite",
+      "part_of_speech": "noun",
       "definition": "A set of programs with a uniform design, or a set of connected rooms.",
       "clues": [
         {
@@ -18729,6 +19264,7 @@
     },
     {
       "word": "logic",
+      "part_of_speech": "noun",
       "definition": "Reasoning conducted or assessed according to strict principles of validity.",
       "clues": [
         {
@@ -18764,6 +19300,7 @@
     },
     {
       "word": "trait",
+      "part_of_speech": "noun",
       "definition": "A distinguishing quality or characteristic, typically one belonging to a person.",
       "clues": [
         {
@@ -18799,6 +19336,7 @@
     },
     {
       "word": "graph",
+      "part_of_speech": "noun",
       "definition": "A diagram showing the relation between variable quantities.",
       "clues": [
         {
@@ -18834,6 +19372,7 @@
     },
     {
       "word": "cycle",
+      "part_of_speech": "noun",
       "definition": "A series of events that are regularly repeated in the same order.",
       "clues": [
         {
@@ -18869,6 +19408,7 @@
     },
     {
       "word": "niche",
+      "part_of_speech": "noun",
       "definition": "A specialized segment of the market for a particular kind of product or service.",
       "clues": [
         {
@@ -18904,6 +19444,7 @@
     },
     {
       "word": "batch",
+      "part_of_speech": "noun",
       "definition": "A quantity or consignment of goods produced at one time.",
       "clues": [
         {
@@ -18939,6 +19480,7 @@
     },
     {
       "word": "array",
+      "part_of_speech": "noun",
       "definition": "An impressive display or range of a particular type of thing, or a data structure.",
       "clues": [
         {
@@ -18974,6 +19516,7 @@
     },
     {
       "word": "focus",
+      "part_of_speech": "noun",
       "definition": "The center of interest or activity.",
       "clues": [
         {
@@ -19009,6 +19552,7 @@
     },
     {
       "word": "ratio",
+      "part_of_speech": "noun",
       "definition": "The quantitative relation between two amounts showing the number of times one value contains or is contained within the other.",
       "clues": [
         {
@@ -19044,6 +19588,7 @@
     },
     {
       "word": "stake",
+      "part_of_speech": "noun",
       "definition": "A sum of money or property invested in a business enterprise.",
       "clues": [
         {
@@ -19079,6 +19624,7 @@
     },
     {
       "word": "setup",
+      "part_of_speech": "noun",
       "definition": "The way in which something, especially an organization or equipment, is organized, planned, or arranged.",
       "clues": [
         {
@@ -19114,6 +19660,7 @@
     },
     {
       "word": "blend",
+      "part_of_speech": "verb",
       "definition": "To mix a substance with another substance so that they combine together.",
       "clues": [
         {
@@ -19149,6 +19696,7 @@
     },
     {
       "word": "match",
+      "part_of_speech": "verb",
       "definition": "To correspond or cause to correspond in some essential respect; make or be harmonious.",
       "clues": [
         {
@@ -19184,6 +19732,7 @@
     },
     {
       "word": "align",
+      "part_of_speech": "verb",
       "definition": "To place or arrange things in a straight line, or to put into agreement or cooperation.",
       "clues": [
         {
@@ -19219,6 +19768,7 @@
     },
     {
       "word": "merit",
+      "part_of_speech": "noun",
       "definition": "The quality of being particularly good or worthy, especially so as to deserve praise or reward.",
       "clues": [
         {
@@ -19254,6 +19804,7 @@
     },
     {
       "word": "demand",
+      "part_of_speech": "noun",
       "definition": "An insistent and peremptory request, or the desire of purchasers for a commodity.",
       "clues": [
         {
@@ -19289,6 +19840,7 @@
     },
     {
       "word": "shrink",
+      "part_of_speech": "verb",
       "definition": "To become or make smaller in size or amount.",
       "clues": [
         {
@@ -19324,6 +19876,7 @@
     },
     {
       "word": "wealth",
+      "part_of_speech": "noun",
       "definition": "An abundance of valuable possessions or money.",
       "clues": [
         {
@@ -19359,6 +19912,7 @@
     },
     {
       "word": "record",
+      "part_of_speech": "noun",
       "definition": "A thing constituting a piece of evidence about the past, especially an account kept in writing.",
       "clues": [
         {
@@ -19394,6 +19948,7 @@
     },
     {
       "word": "advise",
+      "part_of_speech": "verb",
       "definition": "To offer suggestions about the best course of action to someone.",
       "clues": [
         {
@@ -19429,6 +19984,7 @@
     },
     {
       "word": "release",
+      "part_of_speech": "verb",
       "definition": "To allow or enable to escape from confinement; to make a product or information available to the public.",
       "clues": [
         {
@@ -19464,6 +20020,7 @@
     },
     {
       "word": "steer",
+      "part_of_speech": "verb",
       "definition": "To guide or control the movement of a vehicle, course of action, or group of people.",
       "clues": [
         {
@@ -19499,6 +20056,7 @@
     },
     {
       "word": "build",
+      "part_of_speech": "verb",
       "definition": "To construct something by putting parts or material together over a period of time.",
       "clues": [
         {
@@ -19534,6 +20092,7 @@
     },
     {
       "word": "ensure",
+      "part_of_speech": "verb",
       "definition": "To make certain that something shall occur or be the case.",
       "clues": [
         {
@@ -19569,6 +20128,7 @@
     },
     {
       "word": "append",
+      "part_of_speech": "verb",
       "definition": "To add as an attachment or supplement.",
       "clues": [
         {
@@ -19604,6 +20164,7 @@
     },
     {
       "word": "revoke",
+      "part_of_speech": "verb",
       "definition": "To put an end to the validity or operation of a decree, decision, or promise.",
       "clues": [
         {
@@ -19639,6 +20200,7 @@
     },
     {
       "word": "adjust",
+      "part_of_speech": "verb",
       "definition": "To alter or move something slightly in order to achieve the desired fit, appearance, or result.",
       "clues": [
         {
@@ -19674,6 +20236,7 @@
     },
     {
       "word": "secure",
+      "part_of_speech": "verb",
       "definition": "To succeed in obtaining something, or to protect against threats.",
       "clues": [
         {
@@ -19709,6 +20272,7 @@
     },
     {
       "word": "settle",
+      "part_of_speech": "verb",
       "definition": "To resolve or reach an agreement about an argument or problem, or to pay a debt.",
       "clues": [
         {
@@ -19744,6 +20308,7 @@
     },
     {
       "word": "confirm",
+      "part_of_speech": "verb",
       "definition": "To establish the truth or correctness of something previously believed or suspected to be the case.",
       "clues": [
         {
@@ -19779,6 +20344,7 @@
     },
     {
       "word": "reduce",
+      "part_of_speech": "verb",
       "definition": "To make smaller or less in amount, degree, or size.",
       "clues": [
         {
@@ -19814,6 +20380,7 @@
     },
     {
       "word": "consume",
+      "part_of_speech": "verb",
       "definition": "To use up a resource, or to buy goods or services.",
       "clues": [
         {
@@ -19849,6 +20416,7 @@
     },
     {
       "word": "gather",
+      "part_of_speech": "verb",
       "definition": "To bring together and take in from scattered places or sources.",
       "clues": [
         {
@@ -19884,6 +20452,7 @@
     },
     {
       "word": "divide",
+      "part_of_speech": "verb",
       "definition": "To separate or be separated into parts.",
       "clues": [
         {
@@ -19919,6 +20488,7 @@
     },
     {
       "word": "inform",
+      "part_of_speech": "verb",
       "definition": "To give someone facts or information; tell.",
       "clues": [
         {
@@ -19954,6 +20524,7 @@
     },
     {
       "word": "commit",
+      "part_of_speech": "verb",
       "definition": "To pledge or bind to a certain course or policy, or to save changes in a database.",
       "clues": [
         {
@@ -19989,6 +20560,7 @@
     },
     {
       "word": "champion",
+      "part_of_speech": "verb",
       "definition": "To vigorously support or defend the cause of something or someone.",
       "clues": [
         {
@@ -20024,6 +20596,7 @@
     },
     {
       "word": "bankroll",
+      "part_of_speech": "verb",
       "definition": "To support a person, organization, or project financially.",
       "clues": [
         {
@@ -20059,6 +20632,7 @@
     },
     {
       "word": "explore",
+      "part_of_speech": "verb",
       "definition": "To inquire into or discuss a subject or issue in detail.",
       "clues": [
         {
@@ -20094,6 +20668,7 @@
     },
     {
       "word": "portion",
+      "part_of_speech": "noun",
       "definition": "A part of a whole; an amount, section, or piece of something.",
       "clues": [
         {
@@ -20129,6 +20704,7 @@
     },
     {
       "word": "section",
+      "part_of_speech": "noun",
       "definition": "Any of the more or less distinct parts into which something is or may be divided or from which it is made up.",
       "clues": [
         {
@@ -20164,6 +20740,7 @@
     },
     {
       "word": "quarter",
+      "part_of_speech": "noun",
       "definition": "A period of three months, used especially in reference to financial transactions and the payment of bills.",
       "clues": [
         {
@@ -20199,6 +20776,7 @@
     },
     {
       "word": "annual",
+      "part_of_speech": "adjective",
       "definition": "Occurring once a year.",
       "clues": [
         {
@@ -20234,6 +20812,7 @@
     },
     {
       "word": "monthly",
+      "part_of_speech": "adjective",
       "definition": "Done, produced, or occurring once a month.",
       "clues": [
         {
@@ -20269,6 +20848,7 @@
     },
     {
       "word": "weekly",
+      "part_of_speech": "adjective",
       "definition": "Done, produced, or occurring once a week.",
       "clues": [
         {
@@ -20304,6 +20884,7 @@
     },
     {
       "word": "formal",
+      "part_of_speech": "adjective",
       "definition": "Done in accordance with rules of convention or etiquette.",
       "clues": [
         {
@@ -20339,6 +20920,7 @@
     },
     {
       "word": "verbal",
+      "part_of_speech": "adjective",
       "definition": "Relating to or in the form of words, especially spoken rather than written.",
       "clues": [
         {
@@ -20374,6 +20956,7 @@
     },
     {
       "word": "written",
+      "part_of_speech": "adjective",
       "definition": "Expressed in writing rather than spoken.",
       "clues": [
         {
@@ -20409,6 +20992,7 @@
     },
     {
       "word": "visual",
+      "part_of_speech": "adjective",
       "definition": "Relating to seeing or sight, often referring to graphs, charts, or design.",
       "clues": [
         {
@@ -20444,6 +21028,7 @@
     },
     {
       "word": "manual",
+      "part_of_speech": "adjective",
       "definition": "Done with the hands, or operated by a human rather than a machine automatically.",
       "clues": [
         {
@@ -20479,6 +21064,7 @@
     },
     {
       "word": "digital",
+      "part_of_speech": "adjective",
       "definition": "Involving or relating to the use of computer technology.",
       "clues": [
         {
@@ -20514,6 +21100,7 @@
     },
     {
       "word": "check",
+      "part_of_speech": "noun",
       "definition": "A written order to a bank to pay a stated sum from the drawer's account.",
       "clues": [
         {
@@ -20549,6 +21136,7 @@
     },
     {
       "word": "claim",
+      "part_of_speech": "noun",
       "definition": "A formal request for compensation, or an assertion of the truth of something.",
       "clues": [
         {
@@ -20584,6 +21172,7 @@
     },
     {
       "word": "proof",
+      "part_of_speech": "noun",
       "definition": "Evidence or argument establishing a fact or the truth of a statement.",
       "clues": [
         {
@@ -20619,6 +21208,7 @@
     },
     {
       "word": "adopt",
+      "part_of_speech": "verb",
       "definition": "To choose to take up, follow, or use.",
       "clues": [
         {
@@ -20654,6 +21244,7 @@
     },
     {
       "word": "equip",
+      "part_of_speech": "verb",
       "definition": "To supply with the necessary items for a particular purpose.",
       "clues": [
         {
@@ -20689,6 +21280,7 @@
     },
     {
       "word": "forge",
+      "part_of_speech": "verb",
       "definition": "To create a relationship or new conditions, or to produce a fraudulent copy.",
       "clues": [
         {
@@ -20724,6 +21316,7 @@
     },
     {
       "word": "frame",
+      "part_of_speech": "verb",
       "definition": "To formulate a concept, plan, or system.",
       "clues": [
         {
@@ -20759,6 +21352,7 @@
     },
     {
       "word": "weigh",
+      "part_of_speech": "verb",
       "definition": "To assess the nature or importance of, especially with a view to a decision.",
       "clues": [
         {
@@ -20794,6 +21388,7 @@
     },
     {
       "word": "probe",
+      "part_of_speech": "verb",
       "definition": "To physically explore or examine something with the hands or an instrument, or investigate closely.",
       "clues": [
         {
@@ -20829,6 +21424,7 @@
     },
     {
       "word": "trace",
+      "part_of_speech": "verb",
       "definition": "To find or discover by investigation.",
       "clues": [
         {
@@ -20864,6 +21460,7 @@
     },
     {
       "word": "unify",
+      "part_of_speech": "verb",
       "definition": "To make or become united, uniform, or whole.",
       "clues": [
         {
@@ -20899,6 +21496,7 @@
     },
     {
       "word": "field",
+      "part_of_speech": "verb",
       "definition": "To deal with a difficult question, telephone call, etc.",
       "clues": [
         {
@@ -20934,6 +21532,7 @@
     },
     {
       "word": "arena",
+      "part_of_speech": "noun",
       "definition": "A place or scene of activity, debate, or conflict.",
       "clues": [
         {
@@ -20969,6 +21568,7 @@
     },
     {
       "word": "curve",
+      "part_of_speech": "noun",
       "definition": "A line on a graph showing how one quantity varies with respect to another.",
       "clues": [
         {
@@ -21004,6 +21604,7 @@
     },
     {
       "word": "worth",
+      "part_of_speech": "noun",
       "definition": "The value equivalent to that of someone or something, often in financial terms.",
       "clues": [
         {
@@ -21039,6 +21640,7 @@
     },
     {
       "word": "renew",
+      "part_of_speech": "verb",
       "definition": "To resume an activity after an interruption, or extend the period of validity of a contract.",
       "clues": [
         {
@@ -21074,6 +21676,7 @@
     },
     {
       "word": "limit",
+      "part_of_speech": "verb",
       "definition": "To set or serve as a restriction on the size or amount of something.",
       "clues": [
         {
@@ -21109,6 +21712,7 @@
     },
     {
       "word": "boost",
+      "part_of_speech": "verb",
       "definition": "To help or encourage to increase or improve.",
       "clues": [
         {
@@ -21144,6 +21748,7 @@
     },
     {
       "word": "assign",
+      "part_of_speech": "verb",
       "definition": "To allocate a job or duty to someone.",
       "clues": [
         {
@@ -21179,6 +21784,7 @@
     },
     {
       "word": "perform",
+      "part_of_speech": "verb",
       "definition": "To carry out, accomplish, or fulfill an action, task, or function.",
       "clues": [
         {
@@ -21214,6 +21820,7 @@
     },
     {
       "word": "obtain",
+      "part_of_speech": "verb",
       "definition": "To get, acquire, or secure something.",
       "clues": [
         {
@@ -21249,6 +21856,7 @@
     },
     {
       "word": "alter",
+      "part_of_speech": "verb",
       "definition": "To change or cause to change in character or composition, typically in a comparatively small but significant way.",
       "clues": [
         {
@@ -21284,6 +21892,7 @@
     },
     {
       "word": "enlarge",
+      "part_of_speech": "verb",
       "definition": "To make or become bigger or more extensive.",
       "clues": [
         {
@@ -21319,6 +21928,7 @@
     },
     {
       "word": "diminish",
+      "part_of_speech": "verb",
       "definition": "To make or become less.",
       "clues": [
         {
@@ -21354,6 +21964,7 @@
     },
     {
       "word": "preserve",
+      "part_of_speech": "verb",
       "definition": "To maintain something in its original or existing state; keep safe from harm.",
       "clues": [
         {
@@ -21389,6 +22000,7 @@
     },
     {
       "word": "defend",
+      "part_of_speech": "verb",
       "definition": "To resist an attack made on someone or something; to protect from harm or danger.",
       "clues": [
         {
@@ -21424,6 +22036,7 @@
     },
     {
       "word": "provide",
+      "part_of_speech": "verb",
       "definition": "To make available for use; supply.",
       "clues": [
         {
@@ -21459,6 +22072,7 @@
     },
     {
       "word": "assist",
+      "part_of_speech": "verb",
       "definition": "To help someone, typically by doing a share of the work.",
       "clues": [
         {
@@ -21494,6 +22108,7 @@
     },
     {
       "word": "govern",
+      "part_of_speech": "verb",
       "definition": "To conduct the policy, actions, and affairs of a state, organization, or people.",
       "clues": [
         {
@@ -21529,6 +22144,7 @@
     },
     {
       "word": "furnish",
+      "part_of_speech": "verb",
       "definition": "To supply someone with equipment, information, or to fit out a room with furniture.",
       "clues": [
         {
@@ -21564,6 +22180,7 @@
     },
     {
       "word": "anticipate",
+      "part_of_speech": "verb",
       "definition": "To regard as probable; expect or predict.",
       "clues": [
         {
@@ -21599,6 +22216,7 @@
     },
     {
       "word": "notify",
+      "part_of_speech": "verb",
       "definition": "To inform someone of something, typically in a formal or official manner.",
       "clues": [
         {
@@ -21634,6 +22252,7 @@
     },
     {
       "word": "reply",
+      "part_of_speech": "verb",
       "definition": "To say or write something as an answer to a question or statement.",
       "clues": [
         {
@@ -21669,6 +22288,7 @@
     },
     {
       "word": "conclude",
+      "part_of_speech": "verb",
       "definition": "To bring something to an end, or to arrive at a judgment or opinion by reasoning.",
       "clues": [
         {
@@ -21704,6 +22324,7 @@
     },
     {
       "word": "estimate",
+      "part_of_speech": "verb",
       "definition": "To roughly calculate or judge the value, number, quantity, or extent of something.",
       "clues": [
         {
@@ -21739,6 +22360,7 @@
     },
     {
       "word": "bargain",
+      "part_of_speech": "verb",
       "definition": "To negotiate the terms and conditions of a transaction.",
       "clues": [
         {
@@ -21774,6 +22396,7 @@
     },
     {
       "word": "convene",
+      "part_of_speech": "verb",
       "definition": "To come or bring together for a meeting or activity; assemble.",
       "clues": [
         {
@@ -21809,6 +22432,7 @@
     },
     {
       "word": "adjourn",
+      "part_of_speech": "verb",
       "definition": "To break off a meeting, legal case, or game with the intention of resuming it later.",
       "clues": [
         {
@@ -21844,6 +22468,7 @@
     },
     {
       "word": "address",
+      "part_of_speech": "verb",
       "definition": "To speak to a person or an assembly, or to think about and begin to deal with an issue or problem.",
       "clues": [
         {
@@ -21879,6 +22504,7 @@
     },
     {
       "word": "benefit",
+      "part_of_speech": "verb",
       "definition": "To receive an advantage; profit.",
       "clues": [
         {
@@ -21914,6 +22540,7 @@
     },
     {
       "word": "channel",
+      "part_of_speech": "verb",
       "definition": "To direct toward a particular end or object.",
       "clues": [
         {
@@ -21949,6 +22576,7 @@
     },
     {
       "word": "command",
+      "part_of_speech": "verb",
       "definition": "To give an authoritative order, or to have authority over and control of.",
       "clues": [
         {
@@ -21984,6 +22612,7 @@
     },
     {
       "word": "contain",
+      "part_of_speech": "verb",
       "definition": "To prevent a severe problem from increasing in extent or spreading, or to hold within limits.",
       "clues": [
         {
@@ -22019,6 +22648,7 @@
     },
     {
       "word": "display",
+      "part_of_speech": "verb",
       "definition": "To make a prominent exhibition of something in a place where it can be easily seen.",
       "clues": [
         {
@@ -22054,6 +22684,7 @@
     },
     {
       "word": "embrace",
+      "part_of_speech": "verb",
       "definition": "To accept or support a belief, theory, or change willingly and enthusiastically.",
       "clues": [
         {
@@ -22089,6 +22720,7 @@
     },
     {
       "word": "forward",
+      "part_of_speech": "verb",
       "definition": "To send a letter or email on to a further destination.",
       "clues": [
         {
@@ -22124,6 +22756,7 @@
     },
     {
       "word": "involve",
+      "part_of_speech": "verb",
       "definition": "To have or include something as a necessary or integral part or result.",
       "clues": [
         {
@@ -22159,6 +22792,7 @@
     },
     {
       "word": "preeminent",
+      "part_of_speech": "adjective",
       "definition": "Surpassing all others; very distinguished in some way.",
       "clues": [
         {
@@ -22196,6 +22830,7 @@
   "hard": [
     {
       "word": "perspicuous",
+      "part_of_speech": "adjective",
       "definition": "Clearly expressed and easily understood.",
       "clues": [
         {
@@ -22231,6 +22866,7 @@
     },
     {
       "word": "veracious",
+      "part_of_speech": "adjective",
       "definition": "Speaking or representing the truth unfailingly.",
       "clues": [
         {
@@ -22266,6 +22902,7 @@
     },
     {
       "word": "sagacious",
+      "part_of_speech": "adjective",
       "definition": "Having or showing keen mental discernment and good judgment.",
       "clues": [
         {
@@ -22301,6 +22938,7 @@
     },
     {
       "word": "circumspect",
+      "part_of_speech": "adjective",
       "definition": "Wary and unwilling to take risks; carefully considering all circumstances.",
       "clues": [
         {
@@ -22336,6 +22974,7 @@
     },
     {
       "word": "sycophantic",
+      "part_of_speech": "adjective",
       "definition": "Behaving or done in an obsequious way in order to gain advantage.",
       "clues": [
         {
@@ -22371,6 +23010,7 @@
     },
     {
       "word": "tenuous",
+      "part_of_speech": "adjective",
       "definition": "Very weak, slight, or insubstantial.",
       "clues": [
         {
@@ -22406,6 +23046,7 @@
     },
     {
       "word": "exigent",
+      "part_of_speech": "adjective",
       "definition": "Pressing or demanding immediate action or attention.",
       "clues": [
         {
@@ -22441,6 +23082,7 @@
     },
     {
       "word": "unequivocal",
+      "part_of_speech": "adjective",
       "definition": "Leaving no doubt or room for interpretation; absolute.",
       "clues": [
         {
@@ -22476,6 +23118,7 @@
     },
     {
       "word": "punctilious",
+      "part_of_speech": "adjective",
       "definition": "Showing great attention to detail or correct professional behavior.",
       "clues": [
         {
@@ -22511,6 +23154,7 @@
     },
     {
       "word": "intransigent",
+      "part_of_speech": "adjective",
       "definition": "Unwilling or refusing to change one's views or to agree about something.",
       "clues": [
         {
@@ -22546,6 +23190,7 @@
     },
     {
       "word": "esoteric",
+      "part_of_speech": "adjective",
       "definition": "Intended for or likely to be understood by only a small number of people with a specialized knowledge.",
       "clues": [
         {
@@ -22581,6 +23226,7 @@
     },
     {
       "word": "fiduciary",
+      "part_of_speech": "adjective",
       "definition": "Involving trust, especially with regard to the relationship between a trustee and a beneficiary.",
       "clues": [
         {
@@ -22616,6 +23262,7 @@
     },
     {
       "word": "prescient",
+      "part_of_speech": "adjective",
       "definition": "Having or showing knowledge of events before they take place.",
       "clues": [
         {
@@ -22651,6 +23298,7 @@
     },
     {
       "word": "salient",
+      "part_of_speech": "adjective",
       "definition": "Most noticeable or important within a broader context.",
       "clues": [
         {
@@ -22686,6 +23334,7 @@
     },
     {
       "word": "obstinate",
+      "part_of_speech": "adjective",
       "definition": "Stubbornly refusing to change one's opinion or chosen course of action, despite attempts to persuade.",
       "clues": [
         {
@@ -22721,6 +23370,7 @@
     },
     {
       "word": "myopic",
+      "part_of_speech": "adjective",
       "definition": "Lacking imagination, foresight, or intellectual insight; focused only on the short term.",
       "clues": [
         {
@@ -22756,6 +23406,7 @@
     },
     {
       "word": "pejorative",
+      "part_of_speech": "adjective",
       "definition": "Expressing contempt or disapproval.",
       "clues": [
         {
@@ -22791,6 +23442,7 @@
     },
     {
       "word": "draconian",
+      "part_of_speech": "adjective",
       "definition": "Excessively harsh and severe rules, measures, or laws.",
       "clues": [
         {
@@ -22826,6 +23478,7 @@
     },
     {
       "word": "colloquial",
+      "part_of_speech": "adjective",
       "definition": "Used in ordinary or familiar conversation; not formal or literary.",
       "clues": [
         {
@@ -22861,6 +23514,7 @@
     },
     {
       "word": "ancillary",
+      "part_of_speech": "adjective",
       "definition": "Providing necessary support to the primary activities or operation of an organization.",
       "clues": [
         {
@@ -22896,6 +23550,7 @@
     },
     {
       "word": "perfunctory",
+      "part_of_speech": "adjective",
       "definition": "Carried out with a minimum of effort or reflection.",
       "clues": [
         {
@@ -22931,6 +23586,7 @@
     },
     {
       "word": "spurious",
+      "part_of_speech": "adjective",
       "definition": "Not being what it purports to be; superficially plausible, but actually false or fake.",
       "clues": [
         {
@@ -22966,6 +23622,7 @@
     },
     {
       "word": "hegemony",
+      "part_of_speech": "noun",
       "definition": "Leadership or dominance, especially by one state or social group over others.",
       "clues": [
         {
@@ -23001,6 +23658,7 @@
     },
     {
       "word": "nepotism",
+      "part_of_speech": "noun",
       "definition": "The practice among those with power or influence of favoring relatives or friends, especially by giving them jobs.",
       "clues": [
         {
@@ -23036,6 +23694,7 @@
     },
     {
       "word": "ostensible",
+      "part_of_speech": "adjective",
       "definition": "Stated or appearing to be true, but not necessarily so.",
       "clues": [
         {
@@ -23071,6 +23730,7 @@
     },
     {
       "word": "pedantic",
+      "part_of_speech": "adjective",
       "definition": "Excessively concerned with minor details or rules, often displaying academic learning.",
       "clues": [
         {
@@ -23106,6 +23766,7 @@
     },
     {
       "word": "dichotomy",
+      "part_of_speech": "noun",
       "definition": "A division or contrast between two things that are or are represented as being opposed or entirely different.",
       "clues": [
         {
@@ -23141,6 +23802,7 @@
     },
     {
       "word": "prevaricate",
+      "part_of_speech": "verb",
       "definition": "To speak or act in an evasive way to dodge a direct question.",
       "clues": [
         {
@@ -23176,6 +23838,7 @@
     },
     {
       "word": "collusion",
+      "part_of_speech": "noun",
       "definition": "Secret or illegal cooperation or conspiracy, especially in order to cheat or deceive others.",
       "clues": [
         {
@@ -23211,6 +23874,7 @@
     },
     {
       "word": "inexorable",
+      "part_of_speech": "adjective",
       "definition": "Impossible to stop or prevent.",
       "clues": [
         {
@@ -23246,6 +23910,7 @@
     },
     {
       "word": "assiduous",
+      "part_of_speech": "adjective",
       "definition": "Showing great care, attention, and persistent effort.",
       "clues": [
         {
@@ -23281,6 +23946,7 @@
     },
     {
       "word": "vindicate",
+      "part_of_speech": "verb",
       "definition": "To clear someone of blame or suspicion.",
       "clues": [
         {
@@ -23316,6 +23982,7 @@
     },
     {
       "word": "trenchant",
+      "part_of_speech": "adjective",
       "definition": "Vigorous or incisive in expression or style.",
       "clues": [
         {
@@ -23351,6 +24018,7 @@
     },
     {
       "word": "insular",
+      "part_of_speech": "adjective",
       "definition": "Ignorant of or uninterested in cultures, ideas, or peoples outside one's own experience.",
       "clues": [
         {
@@ -23386,6 +24054,7 @@
     },
     {
       "word": "didactic",
+      "part_of_speech": "adjective",
       "definition": "Intended to teach, particularly in having moral instruction as an ulterior motive.",
       "clues": [
         {
@@ -23421,6 +24090,7 @@
     },
     {
       "word": "polemical",
+      "part_of_speech": "adjective",
       "definition": "Of, relating to, or involving strongly critical, controversial, or disputatious writing or speech.",
       "clues": [
         {
@@ -23456,6 +24126,7 @@
     },
     {
       "word": "obdurate",
+      "part_of_speech": "adjective",
       "definition": "Stubbornly refusing to change one's opinion or chosen course of action.",
       "clues": [
         {
@@ -23491,6 +24162,7 @@
     },
     {
       "word": "specious",
+      "part_of_speech": "adjective",
       "definition": "Superficially plausible, but actually wrong or deceptive.",
       "clues": [
         {
@@ -23526,6 +24198,7 @@
     },
     {
       "word": "anomalous",
+      "part_of_speech": "adjective",
       "definition": "Deviating from what is standard, normal, or expected.",
       "clues": [
         {
@@ -23561,6 +24234,7 @@
     },
     {
       "word": "recondite",
+      "part_of_speech": "adjective",
       "definition": "Little known; highly obscure or complex to the general public.",
       "clues": [
         {
@@ -23596,6 +24270,7 @@
     },
     {
       "word": "parochial",
+      "part_of_speech": "adjective",
       "definition": "Having a limited or narrow outlook or scope.",
       "clues": [
         {
@@ -23631,6 +24306,7 @@
     },
     {
       "word": "probity",
+      "part_of_speech": "noun",
       "definition": "The quality of having strong moral principles; honesty and decency.",
       "clues": [
         {
@@ -23666,6 +24342,7 @@
     },
     {
       "word": "remunerate",
+      "part_of_speech": "verb",
       "definition": "To pay someone for services rendered or work done.",
       "clues": [
         {
@@ -23701,6 +24378,7 @@
     },
     {
       "word": "invidious",
+      "part_of_speech": "adjective",
       "definition": "Likely to arouse or incur resentment or anger in others.",
       "clues": [
         {
@@ -23736,6 +24414,7 @@
     },
     {
       "word": "phlegmatic",
+      "part_of_speech": "adjective",
       "definition": "Having an unemotional and stolidly calm disposition.",
       "clues": [
         {
@@ -23771,6 +24450,7 @@
     },
     {
       "word": "amalgamate",
+      "part_of_speech": "verb",
       "definition": "To combine or unite multiple distinct organizations or data sets into one unified entity.",
       "clues": [
         {
@@ -23806,6 +24486,7 @@
     },
     {
       "word": "ameliorate",
+      "part_of_speech": "verb",
       "definition": "To make something bad or unsatisfactory demonstrably better.",
       "clues": [
         {
@@ -23841,6 +24522,7 @@
     },
     {
       "word": "bifurcate",
+      "part_of_speech": "verb",
       "definition": "To divide into two distinct branches or forks.",
       "clues": [
         {
@@ -23876,6 +24558,7 @@
     },
     {
       "word": "capitulate",
+      "part_of_speech": "verb",
       "definition": "To cease to resist an opponent or an unwelcome demand; surrender.",
       "clues": [
         {
@@ -23911,6 +24594,7 @@
     },
     {
       "word": "chicanery",
+      "part_of_speech": "noun",
       "definition": "The use of trickery or deception to achieve a political, financial, or legal purpose.",
       "clues": [
         {
@@ -23946,6 +24630,7 @@
     },
     {
       "word": "cognizant",
+      "part_of_speech": "adjective",
       "definition": "Having knowledge or being deeply aware of specific facts or situations.",
       "clues": [
         {
@@ -23981,6 +24666,7 @@
     },
     {
       "word": "delineate",
+      "part_of_speech": "verb",
       "definition": "To describe or portray something precisely, often outlining boundaries.",
       "clues": [
         {
@@ -24016,6 +24702,7 @@
     },
     {
       "word": "disparate",
+      "part_of_speech": "adjective",
       "definition": "Essentially different in kind; not allowing comparison.",
       "clues": [
         {
@@ -24051,6 +24738,7 @@
     },
     {
       "word": "elucidate",
+      "part_of_speech": "verb",
       "definition": "To make something complicated clear through detailed explanation.",
       "clues": [
         {
@@ -24086,6 +24774,7 @@
     },
     {
       "word": "exonerate",
+      "part_of_speech": "verb",
       "definition": "To absolve someone from blame for a fault or wrongdoing, especially after due consideration.",
       "clues": [
         {
@@ -24121,6 +24810,7 @@
     },
     {
       "word": "extricate",
+      "part_of_speech": "verb",
       "definition": "To free someone or something from a constraint or difficulty.",
       "clues": [
         {
@@ -24156,6 +24846,7 @@
     },
     {
       "word": "inculcate",
+      "part_of_speech": "verb",
       "definition": "To instill an attitude, idea, or habit by persistent instruction.",
       "clues": [
         {
@@ -24191,6 +24882,7 @@
     },
     {
       "word": "deleterious",
+      "part_of_speech": "adjective",
       "definition": "Causing harm or damage, often in an unexpected or gradual way.",
       "clues": [
         {
@@ -24226,6 +24918,7 @@
     },
     {
       "word": "impecunious",
+      "part_of_speech": "adjective",
       "definition": "Having little or no money; destitute.",
       "clues": [
         {
@@ -24261,6 +24954,7 @@
     },
     {
       "word": "pusillanimous",
+      "part_of_speech": "adjective",
       "definition": "Showing a lack of courage or determination; timid.",
       "clues": [
         {
@@ -24296,6 +24990,7 @@
     },
     {
       "word": "surreptitious",
+      "part_of_speech": "adjective",
       "definition": "Kept secret, especially because it would not be approved of.",
       "clues": [
         {
@@ -24331,6 +25026,7 @@
     },
     {
       "word": "acrimonious",
+      "part_of_speech": "adjective",
       "definition": "Angry and bitter, typically of speech or a debate.",
       "clues": [
         {
@@ -24366,6 +25062,7 @@
     },
     {
       "word": "egalitarian",
+      "part_of_speech": "adjective",
       "definition": "Believing in or based on the principle that all people are equal and deserve equal rights and opportunities.",
       "clues": [
         {
@@ -24401,6 +25098,7 @@
     },
     {
       "word": "iconoclastic",
+      "part_of_speech": "adjective",
       "definition": "Criticizing or attacking cherished beliefs or established corporate norms.",
       "clues": [
         {
@@ -24436,6 +25134,7 @@
     },
     {
       "word": "vitriolic",
+      "part_of_speech": "adjective",
       "definition": "Filled with bitter criticism or malice.",
       "clues": [
         {
@@ -24471,6 +25170,7 @@
     },
     {
       "word": "sinecure",
+      "part_of_speech": "noun",
       "definition": "A position requiring little or no work but giving the holder status or financial benefit.",
       "clues": [
         {
@@ -24506,6 +25206,7 @@
     },
     {
       "word": "profligate",
+      "part_of_speech": "adjective",
       "definition": "Recklessly extravagant or wasteful in the use of resources.",
       "clues": [
         {
@@ -24541,6 +25242,7 @@
     },
     {
       "word": "rapacious",
+      "part_of_speech": "adjective",
       "definition": "Aggressively greedy or grasping.",
       "clues": [
         {
@@ -24576,6 +25278,7 @@
     },
     {
       "word": "retrenchment",
+      "part_of_speech": "noun",
       "definition": "The reduction of costs or spending in response to economic difficulty.",
       "clues": [
         {
@@ -24611,6 +25314,7 @@
     },
     {
       "word": "fungible",
+      "part_of_speech": "adjective",
       "definition": "Able to replace or be replaced by another identical item; mutually interchangeable.",
       "clues": [
         {
@@ -24646,6 +25350,7 @@
     },
     {
       "word": "malfeasance",
+      "part_of_speech": "noun",
       "definition": "Wrongdoing, especially by a public official or corporate executive.",
       "clues": [
         {
@@ -24681,6 +25386,7 @@
     },
     {
       "word": "grandiloquent",
+      "part_of_speech": "adjective",
       "definition": "Pompous or extravagant in language, style, or manner, especially in a way that is intended to impress.",
       "clues": [
         {
@@ -24716,6 +25422,7 @@
     },
     {
       "word": "taciturn",
+      "part_of_speech": "adjective",
       "definition": "Reserved or uncommunicative in speech; saying little.",
       "clues": [
         {
@@ -24751,6 +25458,7 @@
     },
     {
       "word": "calumny",
+      "part_of_speech": "noun",
       "definition": "The making of false and defamatory statements in order to damage someone's reputation.",
       "clues": [
         {
@@ -24786,6 +25494,7 @@
     },
     {
       "word": "effrontery",
+      "part_of_speech": "noun",
       "definition": "Insolent or impertinent behavior that violates professional norms.",
       "clues": [
         {
@@ -24821,6 +25530,7 @@
     },
     {
       "word": "garrulous",
+      "part_of_speech": "adjective",
       "definition": "Excessively talkative, especially on trivial matters.",
       "clues": [
         {
@@ -24856,6 +25566,7 @@
     },
     {
       "word": "hackneyed",
+      "part_of_speech": "adjective",
       "definition": "Lacking significance through having been overused; unoriginal and trite.",
       "clues": [
         {
@@ -24891,6 +25602,7 @@
     },
     {
       "word": "ignominious",
+      "part_of_speech": "adjective",
       "definition": "Deserving or causing public disgrace or shame.",
       "clues": [
         {
@@ -24926,6 +25638,7 @@
     },
     {
       "word": "juxtapose",
+      "part_of_speech": "verb",
       "definition": "To place or deal with close together for contrasting effect.",
       "clues": [
         {
@@ -24961,6 +25674,7 @@
     },
     {
       "word": "lethargic",
+      "part_of_speech": "adjective",
       "definition": "Affected by lethargy; sluggish and apathetic.",
       "clues": [
         {
@@ -24996,6 +25710,7 @@
     },
     {
       "word": "palliate",
+      "part_of_speech": "verb",
       "definition": "To make a disease or its symptoms less severe without removing the cause, or to mitigate a problem.",
       "clues": [
         {
@@ -25031,6 +25746,7 @@
     },
     {
       "word": "querulous",
+      "part_of_speech": "adjective",
       "definition": "Complaining in a petulant or whining manner.",
       "clues": [
         {
@@ -25066,6 +25782,7 @@
     },
     {
       "word": "umbrage",
+      "part_of_speech": "noun",
       "definition": "Offense or annoyance.",
       "clues": [
         {
@@ -25101,6 +25818,7 @@
     },
     {
       "word": "vacillate",
+      "part_of_speech": "verb",
       "definition": "To alternate or waver between different opinions or actions; be indecisive.",
       "clues": [
         {
@@ -25136,6 +25854,7 @@
     },
     {
       "word": "fatuous",
+      "part_of_speech": "adjective",
       "definition": "Silly and pointless.",
       "clues": [
         {
@@ -25171,6 +25890,7 @@
     },
     {
       "word": "gregarious",
+      "part_of_speech": "adjective",
       "definition": "Fond of company; sociable.",
       "clues": [
         {
@@ -25206,6 +25926,7 @@
     },
     {
       "word": "harangue",
+      "part_of_speech": "noun",
       "definition": "A lengthy and aggressive speech.",
       "clues": [
         {
@@ -25241,6 +25962,7 @@
     },
     {
       "word": "impervious",
+      "part_of_speech": "adjective",
       "definition": "Unable to be affected by; immune to influence.",
       "clues": [
         {
@@ -25276,6 +25998,7 @@
     },
     {
       "word": "maverick",
+      "part_of_speech": "noun",
       "definition": "An unorthodox or independent-minded person.",
       "clues": [
         {
@@ -25311,6 +26034,7 @@
     },
     {
       "word": "nascent",
+      "part_of_speech": "adjective",
       "definition": "Just coming into existence and beginning to display signs of future potential.",
       "clues": [
         {
@@ -25346,6 +26070,7 @@
     },
     {
       "word": "perquisite",
+      "part_of_speech": "noun",
       "definition": "A thing regarded as a special right or privilege enjoyed as a result of one's position.",
       "clues": [
         {
@@ -25381,6 +26106,7 @@
     },
     {
       "word": "vitiate",
+      "part_of_speech": "verb",
       "definition": "To spoil or impair the quality or efficiency of; destroy or impair the legal validity of.",
       "clues": [
         {
@@ -25416,6 +26142,7 @@
     },
     {
       "word": "adumbrate",
+      "part_of_speech": "verb",
       "definition": "To report or represent in outline; to indicate faintly.",
       "clues": [
         {
@@ -25451,6 +26178,7 @@
     },
     {
       "word": "abrogate",
+      "part_of_speech": "verb",
       "definition": "To repeal or do away with a law, right, or formal agreement.",
       "clues": [
         {
@@ -25486,6 +26214,7 @@
     },
     {
       "word": "rectitude",
+      "part_of_speech": "noun",
       "definition": "Morally correct behavior or thinking; righteousness.",
       "clues": [
         {
@@ -25521,6 +26250,7 @@
     },
     {
       "word": "exigency",
+      "part_of_speech": "noun",
       "definition": "An urgent need or demand requiring immediate action.",
       "clues": [
         {
@@ -25556,6 +26286,7 @@
     },
     {
       "word": "martinet",
+      "part_of_speech": "noun",
       "definition": "A strict disciplinarian, especially one who demands strict adherence to the rules.",
       "clues": [
         {
@@ -25591,6 +26322,7 @@
     },
     {
       "word": "fractious",
+      "part_of_speech": "adjective",
       "definition": "Irritable and quarrelsome; difficult to control.",
       "clues": [
         {
@@ -25626,6 +26358,7 @@
     },
     {
       "word": "protean",
+      "part_of_speech": "adjective",
       "definition": "Tending or able to change frequently or easily; versatile.",
       "clues": [
         {
@@ -25661,6 +26394,7 @@
     },
     {
       "word": "saturnine",
+      "part_of_speech": "adjective",
       "definition": "Slow and gloomy in manner or disposition.",
       "clues": [
         {
@@ -25696,6 +26430,7 @@
     },
     {
       "word": "scrupulous",
+      "part_of_speech": "adjective",
       "definition": "Diligent, thorough, and extremely attentive to details; very concerned to avoid doing wrong.",
       "clues": [
         {
@@ -25731,6 +26466,7 @@
     },
     {
       "word": "pecuniary",
+      "part_of_speech": "adjective",
       "definition": "Relating to or consisting of money.",
       "clues": [
         {
@@ -25766,6 +26502,7 @@
     },
     {
       "word": "insidious",
+      "part_of_speech": "adjective",
       "definition": "Proceeding in a gradual, subtle way, but with harmful effects.",
       "clues": [
         {
@@ -25801,6 +26538,7 @@
     },
     {
       "word": "celerity",
+      "part_of_speech": "noun",
       "definition": "Swiftness of movement or action in a professional setting.",
       "clues": [
         {
@@ -25836,6 +26574,7 @@
     },
     {
       "word": "implacable",
+      "part_of_speech": "adjective",
       "definition": "Unable to be placated, appeased, or significantly changed.",
       "clues": [
         {
@@ -25871,6 +26610,7 @@
     },
     {
       "word": "duplicitous",
+      "part_of_speech": "adjective",
       "definition": "Deceitful in speech or conduct, especially by speaking or acting in two different ways.",
       "clues": [
         {
@@ -25906,6 +26646,7 @@
     },
     {
       "word": "labyrinthine",
+      "part_of_speech": "adjective",
       "definition": "Like a labyrinth; highly confusing and complicated.",
       "clues": [
         {
@@ -25941,6 +26682,7 @@
     },
     {
       "word": "meretricious",
+      "part_of_speech": "adjective",
       "definition": "Apparently attractive but having in reality no value or integrity.",
       "clues": [
         {
@@ -25976,6 +26718,7 @@
     },
     {
       "word": "sedulous",
+      "part_of_speech": "adjective",
       "definition": "Showing dedication and diligence in a task.",
       "clues": [
         {
@@ -26011,6 +26754,7 @@
     },
     {
       "word": "unctuous",
+      "part_of_speech": "adjective",
       "definition": "Excessively or ingratiatingly flattering; oily.",
       "clues": [
         {
@@ -26046,6 +26790,7 @@
     },
     {
       "word": "contumacious",
+      "part_of_speech": "adjective",
       "definition": "Stubbornly or willfully disobedient to authority.",
       "clues": [
         {
@@ -26081,6 +26826,7 @@
     },
     {
       "word": "imperious",
+      "part_of_speech": "adjective",
       "definition": "Assuming power or authority without justification; arrogant and domineering.",
       "clues": [
         {
@@ -26116,6 +26862,7 @@
     },
     {
       "word": "omnipresent",
+      "part_of_speech": "adjective",
       "definition": "Widely or constantly encountered; common or widespread.",
       "clues": [
         {
@@ -26151,6 +26898,7 @@
     },
     {
       "word": "putative",
+      "part_of_speech": "adjective",
       "definition": "Generally considered or reputed to be, without official confirmation.",
       "clues": [
         {
@@ -26186,6 +26934,7 @@
     },
     {
       "word": "concomitant",
+      "part_of_speech": "adjective",
       "definition": "Naturally accompanying or associated.",
       "clues": [
         {
@@ -26221,6 +26970,7 @@
     },
     {
       "word": "litigious",
+      "part_of_speech": "adjective",
       "definition": "Unreasonably prone to go to law to settle disputes.",
       "clues": [
         {
@@ -26256,6 +27006,7 @@
     },
     {
       "word": "restive",
+      "part_of_speech": "adjective",
       "definition": "Unable to keep still or silent and becoming increasingly difficult to control, especially because of dissatisfaction.",
       "clues": [
         {
@@ -26291,6 +27042,7 @@
     },
     {
       "word": "opine",
+      "part_of_speech": "verb",
       "definition": "To hold and state as one's opinion or judgment.",
       "clues": [
         {
@@ -26326,6 +27078,7 @@
     },
     {
       "word": "obviate",
+      "part_of_speech": "verb",
       "definition": "To remove a need or difficulty before it happens.",
       "clues": [
         {
@@ -26361,6 +27114,7 @@
     },
     {
       "word": "excoriate",
+      "part_of_speech": "verb",
       "definition": "To censure or criticize severely.",
       "clues": [
         {
@@ -26396,6 +27150,7 @@
     },
     {
       "word": "inveterate",
+      "part_of_speech": "adjective",
       "definition": "Having a particular habit, activity, or interest that is long-established and unlikely to change.",
       "clues": [
         {
@@ -26431,6 +27186,7 @@
     },
     {
       "word": "pugnacious",
+      "part_of_speech": "adjective",
       "definition": "Eager or quick to argue, quarrel, or fight in professional settings.",
       "clues": [
         {
@@ -26466,6 +27222,7 @@
     },
     {
       "word": "recrimination",
+      "part_of_speech": "noun",
       "definition": "An accusation in response to one from someone else.",
       "clues": [
         {
@@ -26501,6 +27258,7 @@
     },
     {
       "word": "ostentatious",
+      "part_of_speech": "adjective",
       "definition": "Characterized by vulgar or pretentious display; designed to impress or attract notice.",
       "clues": [
         {
@@ -26536,6 +27294,7 @@
     },
     {
       "word": "charlatan",
+      "part_of_speech": "noun",
       "definition": "A person falsely claiming to have a special knowledge or skill; a fraud.",
       "clues": [
         {
@@ -26571,6 +27330,7 @@
     },
     {
       "word": "dilettante",
+      "part_of_speech": "noun",
       "definition": "A person who cultivates an area of interest without real commitment or knowledge.",
       "clues": [
         {
@@ -26606,6 +27366,7 @@
     },
     {
       "word": "minatory",
+      "part_of_speech": "adjective",
       "definition": "Expressing or conveying a threat.",
       "clues": [
         {
@@ -26641,6 +27402,7 @@
     },
     {
       "word": "mendacity",
+      "part_of_speech": "noun",
       "definition": "Untruthfulness; tendency to lie.",
       "clues": [
         {
@@ -26676,6 +27438,7 @@
     },
     {
       "word": "intractable",
+      "part_of_speech": "adjective",
       "definition": "Hard to control or deal with; extremely stubborn.",
       "clues": [
         {
@@ -26711,6 +27474,7 @@
     },
     {
       "word": "belligerent",
+      "part_of_speech": "adjective",
       "definition": "Hostile and aggressive in professional environments.",
       "clues": [
         {
@@ -26746,6 +27510,7 @@
     },
     {
       "word": "monolithic",
+      "part_of_speech": "adjective",
       "definition": "Large, powerful, and intractably indivisible and uniform.",
       "clues": [
         {
@@ -26781,6 +27546,7 @@
     },
     {
       "word": "superfluous",
+      "part_of_speech": "adjective",
       "definition": "Unnecessary, especially through being more than enough.",
       "clues": [
         {
@@ -26816,6 +27582,7 @@
     },
     {
       "word": "anachronism",
+      "part_of_speech": "noun",
       "definition": "A thing belonging or appropriate to a period other than that in which it exists, especially a thing that is conspicuously old-fashioned.",
       "clues": [
         {
@@ -26851,6 +27618,7 @@
     },
     {
       "word": "conundrum",
+      "part_of_speech": "noun",
       "definition": "A confusing and difficult problem or question.",
       "clues": [
         {
@@ -26886,6 +27654,7 @@
     },
     {
       "word": "inscrutable",
+      "part_of_speech": "adjective",
       "definition": "Impossible to understand or interpret.",
       "clues": [
         {
@@ -26921,6 +27690,7 @@
     },
     {
       "word": "interlocutor",
+      "part_of_speech": "noun",
       "definition": "A person who takes part in a dialogue or conversation.",
       "clues": [
         {
@@ -26956,6 +27726,7 @@
     },
     {
       "word": "obfuscation",
+      "part_of_speech": "noun",
       "definition": "The action of making something obscure, unclear, or unintelligible.",
       "clues": [
         {
@@ -26991,6 +27762,7 @@
     },
     {
       "word": "obsolescence",
+      "part_of_speech": "noun",
       "definition": "The process of becoming obsolete or outdated and no longer used.",
       "clues": [
         {
@@ -27026,6 +27798,7 @@
     },
     {
       "word": "prognosticate",
+      "part_of_speech": "verb",
       "definition": "To foretell or prophesy a future event.",
       "clues": [
         {
@@ -27061,6 +27834,7 @@
     },
     {
       "word": "heuristic",
+      "part_of_speech": "adjective",
       "definition": "Enabling a person to discover or learn something for themselves; a practical approach to problem-solving.",
       "clues": [
         {
@@ -27096,6 +27870,7 @@
     },
     {
       "word": "symbiosis",
+      "part_of_speech": "noun",
       "definition": "A mutually beneficial relationship between different people or groups.",
       "clues": [
         {
@@ -27131,6 +27906,7 @@
     },
     {
       "word": "paucity",
+      "part_of_speech": "noun",
       "definition": "The presence of something only in small or insufficient quantities or amounts; scarcity.",
       "clues": [
         {
@@ -27166,6 +27942,7 @@
     },
     {
       "word": "dearth",
+      "part_of_speech": "noun",
       "definition": "A scarcity or lack of something.",
       "clues": [
         {
@@ -27201,6 +27978,7 @@
     },
     {
       "word": "surfeit",
+      "part_of_speech": "noun",
       "definition": "An excessive amount of something.",
       "clues": [
         {
@@ -27236,6 +28014,7 @@
     },
     {
       "word": "interregnum",
+      "part_of_speech": "noun",
       "definition": "A period when normal government or corporate leadership is suspended.",
       "clues": [
         {
@@ -27271,6 +28050,7 @@
     },
     {
       "word": "imprimatur",
+      "part_of_speech": "noun",
       "definition": "A person's authoritative approval or official license.",
       "clues": [
         {
@@ -27306,6 +28086,7 @@
     },
     {
       "word": "mordant",
+      "part_of_speech": "adjective",
       "definition": "Having or showing a sharp or critical quality; biting.",
       "clues": [
         {
@@ -27341,6 +28122,7 @@
     },
     {
       "word": "servile",
+      "part_of_speech": "adjective",
       "definition": "Having or showing an excessive willingness to serve or please others.",
       "clues": [
         {
@@ -27376,6 +28158,7 @@
     },
     {
       "word": "hidebound",
+      "part_of_speech": "adjective",
       "definition": "Unwilling or unable to change because of tradition or convention.",
       "clues": [
         {
@@ -27411,6 +28194,7 @@
     },
     {
       "word": "captious",
+      "part_of_speech": "adjective",
       "definition": "Tending to find fault or raise petty objections.",
       "clues": [
         {
@@ -27446,6 +28230,7 @@
     },
     {
       "word": "odious",
+      "part_of_speech": "adjective",
       "definition": "Extremely unpleasant; repulsive.",
       "clues": [
         {
@@ -27481,6 +28266,7 @@
     },
     {
       "word": "temerity",
+      "part_of_speech": "noun",
       "definition": "Excessive confidence or boldness; audacity.",
       "clues": [
         {
@@ -27516,6 +28302,7 @@
     },
     {
       "word": "derogatory",
+      "part_of_speech": "adjective",
       "definition": "Showing a critical or disrespectful attitude.",
       "clues": [
         {
@@ -27551,6 +28338,7 @@
     },
     {
       "word": "fawning",
+      "part_of_speech": "adjective",
       "definition": "Displaying exaggerated flattery or affection, typically in order to gain favor.",
       "clues": [
         {
@@ -27586,6 +28374,7 @@
     },
     {
       "word": "fallacious",
+      "part_of_speech": "adjective",
       "definition": "Based on a mistaken belief; logically unsound.",
       "clues": [
         {
@@ -27621,6 +28410,7 @@
     },
     {
       "word": "arcane",
+      "part_of_speech": "adjective",
       "definition": "Understood by few; mysterious or secret.",
       "clues": [
         {
@@ -27656,6 +28446,7 @@
     },
     {
       "word": "confluence",
+      "part_of_speech": "noun",
       "definition": "An act or process of merging; the junction of two rivers.",
       "clues": [
         {
@@ -27691,6 +28482,7 @@
     },
     {
       "word": "inure",
+      "part_of_speech": "verb",
       "definition": "To accustom someone to something, especially something unpleasant.",
       "clues": [
         {
@@ -27726,6 +28518,7 @@
     },
     {
       "word": "venal",
+      "part_of_speech": "adjective",
       "definition": "Showing or motivated by susceptibility to bribery or corruption.",
       "clues": [
         {
@@ -27761,6 +28554,7 @@
     },
     {
       "word": "otiose",
+      "part_of_speech": "adjective",
       "definition": "Serving no practical purpose or result.",
       "clues": [
         {
@@ -27796,6 +28590,7 @@
     },
     {
       "word": "philippic",
+      "part_of_speech": "noun",
       "definition": "A bitter attack or denunciation, especially a verbal one.",
       "clues": [
         {
@@ -27831,6 +28626,7 @@
     },
     {
       "word": "splenetic",
+      "part_of_speech": "adjective",
       "definition": "Bad-tempered, spiteful.",
       "clues": [
         {
@@ -27866,6 +28662,7 @@
     },
     {
       "word": "obloquy",
+      "part_of_speech": "noun",
       "definition": "Strong public criticism or verbal abuse.",
       "clues": [
         {
@@ -27901,6 +28698,7 @@
     },
     {
       "word": "vanguard",
+      "part_of_speech": "noun",
       "definition": "A group of people leading the way in new developments or ideas.",
       "clues": [
         {
@@ -27936,6 +28734,7 @@
     },
     {
       "word": "pariah",
+      "part_of_speech": "noun",
       "definition": "An outcast; someone who is despised or rejected by society or their professional peers.",
       "clues": [
         {
@@ -27971,6 +28770,7 @@
     },
     {
       "word": "sartorial",
+      "part_of_speech": "adjective",
       "definition": "Of or relating to tailoring, clothes, or style of dress.",
       "clues": [
         {
@@ -28006,6 +28806,7 @@
     },
     {
       "word": "salubrious",
+      "part_of_speech": "adjective",
       "definition": "Health-giving; healthy, or pleasant.",
       "clues": [
         {
@@ -28041,6 +28842,7 @@
     },
     {
       "word": "inflexible",
+      "part_of_speech": "adjective",
       "definition": "Unwilling to change or compromise.",
       "clues": [
         {
@@ -28076,6 +28878,7 @@
     },
     {
       "word": "disparaging",
+      "part_of_speech": "adjective",
       "definition": "Expressing the opinion that something is of little worth; derogatory.",
       "clues": [
         {
@@ -28111,6 +28914,7 @@
     },
     {
       "word": "pervasive",
+      "part_of_speech": "adjective",
       "definition": "Spreading widely throughout an area or a group of people.",
       "clues": [
         {
@@ -28146,6 +28950,7 @@
     },
     {
       "word": "ingratiating",
+      "part_of_speech": "adjective",
       "definition": "Intended to gain approval or favor; sycophantic.",
       "clues": [
         {
@@ -28181,6 +28986,7 @@
     },
     {
       "word": "transitory",
+      "part_of_speech": "adjective",
       "definition": "Not permanent; temporary or fleeting.",
       "clues": [
         {
@@ -28216,6 +29022,7 @@
     },
     {
       "word": "dictatorial",
+      "part_of_speech": "adjective",
       "definition": "Of or typical of a ruler with total power; arrogant and domineering.",
       "clues": [
         {
@@ -28251,6 +29058,7 @@
     },
     {
       "word": "subterfuge",
+      "part_of_speech": "noun",
       "definition": "Deceit used in order to achieve one's goal.",
       "clues": [
         {
@@ -28286,6 +29094,7 @@
     },
     {
       "word": "contentious",
+      "part_of_speech": "adjective",
       "definition": "Causing or likely to cause an argument; controversial.",
       "clues": [
         {
@@ -28321,6 +29130,7 @@
     },
     {
       "word": "vacuous",
+      "part_of_speech": "adjective",
       "definition": "Having or showing a lack of thought or intelligence; mindless.",
       "clues": [
         {
@@ -28356,6 +29166,7 @@
     },
     {
       "word": "erratic",
+      "part_of_speech": "adjective",
       "definition": "Not even or regular in pattern or movement; unpredictable.",
       "clues": [
         {
@@ -28391,6 +29202,7 @@
     },
     {
       "word": "stolid",
+      "part_of_speech": "adjective",
       "definition": "Calm, dependable, and showing little emotion or animation.",
       "clues": [
         {
@@ -28426,6 +29238,7 @@
     },
     {
       "word": "destitute",
+      "part_of_speech": "adjective",
       "definition": "Without the basic necessities of life; in a state of absolute poverty.",
       "clues": [
         {
@@ -28461,6 +29274,7 @@
     },
     {
       "word": "penurious",
+      "part_of_speech": "adjective",
       "definition": "Extremely poor or poverty-stricken; parsimonious.",
       "clues": [
         {
@@ -28496,6 +29310,7 @@
     },
     {
       "word": "incisive",
+      "part_of_speech": "adjective",
       "definition": "Intelligently analytical and clear-thinking.",
       "clues": [
         {
@@ -28531,6 +29346,7 @@
     },
     {
       "word": "avarice",
+      "part_of_speech": "noun",
       "definition": "Extreme greed for wealth or material gain.",
       "clues": [
         {
@@ -28566,6 +29382,7 @@
     },
     {
       "word": "cupidity",
+      "part_of_speech": "noun",
       "definition": "Greed for money or possessions.",
       "clues": [
         {
@@ -28601,6 +29418,7 @@
     },
     {
       "word": "venality",
+      "part_of_speech": "noun",
       "definition": "The condition of being susceptible to bribery or corruption.",
       "clues": [
         {
@@ -28636,6 +29454,7 @@
     },
     {
       "word": "complacent",
+      "part_of_speech": "adjective",
       "definition": "Showing smug or uncritical satisfaction with oneself or one's achievements.",
       "clues": [
         {
@@ -28671,6 +29490,7 @@
     },
     {
       "word": "indolent",
+      "part_of_speech": "adjective",
       "definition": "Wanting to avoid activity or exertion; lazy.",
       "clues": [
         {
@@ -28706,6 +29526,7 @@
     },
     {
       "word": "feckless",
+      "part_of_speech": "adjective",
       "definition": "Lacking initiative or strength of character; irresponsible.",
       "clues": [
         {
@@ -28741,6 +29562,7 @@
     },
     {
       "word": "shiftless",
+      "part_of_speech": "adjective",
       "definition": "Characterized by laziness, indolence, and a lack of ambition.",
       "clues": [
         {
@@ -28776,6 +29598,7 @@
     },
     {
       "word": "finicky",
+      "part_of_speech": "adjective",
       "definition": "Fussy about one's needs or requirements; showing or requiring great attention to detail.",
       "clues": [
         {
@@ -28811,6 +29634,7 @@
     },
     {
       "word": "malignant",
+      "part_of_speech": "adjective",
       "definition": "Malevolent, or highly infectious and dangerous in a system.",
       "clues": [
         {
@@ -28846,6 +29670,7 @@
     },
     {
       "word": "toady",
+      "part_of_speech": "noun",
       "definition": "A person who behaves obsequiously to someone important.",
       "clues": [
         {
@@ -28881,6 +29706,7 @@
     },
     {
       "word": "myrmidon",
+      "part_of_speech": "noun",
       "definition": "A follower or subordinate of a powerful person, typically one who executes orders unquestioningly.",
       "clues": [
         {
@@ -28916,6 +29742,7 @@
     },
     {
       "word": "schism",
+      "part_of_speech": "noun",
       "definition": "A split or division between strongly opposed sections or parties, caused by differences in opinion or belief.",
       "clues": [
         {
@@ -28951,6 +29778,7 @@
     },
     {
       "word": "fiat",
+      "part_of_speech": "noun",
       "definition": "A formal authorization or proposition; a decree.",
       "clues": [
         {
@@ -28986,6 +29814,7 @@
     },
     {
       "word": "dictum",
+      "part_of_speech": "noun",
       "definition": "A formal pronouncement from an authoritative source.",
       "clues": [
         {
@@ -29021,6 +29850,7 @@
     },
     {
       "word": "tenet",
+      "part_of_speech": "noun",
       "definition": "A principle or belief, especially one of the main principles of an organization.",
       "clues": [
         {
@@ -29056,6 +29886,7 @@
     },
     {
       "word": "maxim",
+      "part_of_speech": "noun",
       "definition": "A short statement expressing a general truth or rule of conduct.",
       "clues": [
         {
@@ -29091,6 +29922,7 @@
     },
     {
       "word": "axiom",
+      "part_of_speech": "noun",
       "definition": "A statement or proposition that is regarded as being established, accepted, or self-evidently true.",
       "clues": [
         {
@@ -29126,6 +29958,7 @@
     },
     {
       "word": "dogma",
+      "part_of_speech": "noun",
       "definition": "A principle or set of principles laid down by an authority as incontrovertibly true.",
       "clues": [
         {
@@ -29161,6 +29994,7 @@
     },
     {
       "word": "staid",
+      "part_of_speech": "adjective",
       "definition": "Sedate, respectable, and unadventurous.",
       "clues": [
         {
@@ -29196,6 +30030,7 @@
     },
     {
       "word": "vapid",
+      "part_of_speech": "adjective",
       "definition": "Offering nothing that is stimulating or challenging; insipid.",
       "clues": [
         {
@@ -29231,6 +30066,7 @@
     },
     {
       "word": "tepid",
+      "part_of_speech": "adjective",
       "definition": "Showing little enthusiasm; lukewarm.",
       "clues": [
         {
@@ -29266,6 +30102,7 @@
     },
     {
       "word": "torpid",
+      "part_of_speech": "adjective",
       "definition": "Mentally or physically inactive; lethargic.",
       "clues": [
         {
@@ -29301,6 +30138,7 @@
     },
     {
       "word": "graft",
+      "part_of_speech": "noun",
       "definition": "Practices, especially bribery, used to secure illicit gains in politics or business.",
       "clues": [
         {
@@ -29336,6 +30174,7 @@
     },
     {
       "word": "fealty",
+      "part_of_speech": "noun",
       "definition": "Sworn loyalty to a lord or powerful corporate figure.",
       "clues": [
         {
@@ -29371,6 +30210,7 @@
     },
     {
       "word": "fulsome",
+      "part_of_speech": "adjective",
       "definition": "Complimentary or flattering to an excessive, almost offensive degree.",
       "clues": [
         {
@@ -29406,6 +30246,7 @@
     },
     {
       "word": "sapient",
+      "part_of_speech": "adjective",
       "definition": "Wise, or attempting to appear wise.",
       "clues": [
         {
@@ -29441,6 +30282,7 @@
     },
     {
       "word": "chary",
+      "part_of_speech": "adjective",
       "definition": "Cautiously or suspiciously reluctant to do something.",
       "clues": [
         {
@@ -29476,6 +30318,7 @@
     },
     {
       "word": "refractory",
+      "part_of_speech": "adjective",
       "definition": "Stubborn or unmanageable, resisting ordinary control.",
       "clues": [
         {
@@ -29511,6 +30354,7 @@
     },
     {
       "word": "purblind",
+      "part_of_speech": "adjective",
       "definition": "Having impaired or defective vision; lacking in vision, insight, or understanding.",
       "clues": [
         {
@@ -29546,6 +30390,7 @@
     },
     {
       "word": "stringent",
+      "part_of_speech": "adjective",
       "definition": "Strict, precise, and exacting regulations, requirements, or conditions.",
       "clues": [
         {
@@ -29581,6 +30426,7 @@
     },
     {
       "word": "vituperative",
+      "part_of_speech": "adjective",
       "definition": "Bitter and abusive in communication or criticism.",
       "clues": [
         {
@@ -29616,6 +30462,7 @@
     },
     {
       "word": "vernacular",
+      "part_of_speech": "noun",
       "definition": "The language or dialect spoken by the ordinary people in a particular region, or the terminology of a specific profession.",
       "clues": [
         {
@@ -29651,6 +30498,7 @@
     },
     {
       "word": "appurtenant",
+      "part_of_speech": "adjective",
       "definition": "Belonging; pertinent; acting as an accessory to something more important.",
       "clues": [
         {
@@ -29686,6 +30534,7 @@
     },
     {
       "word": "fugitive",
+      "part_of_speech": "adjective",
       "definition": "Quick to disappear; fleeting or transient.",
       "clues": [
         {
@@ -29721,6 +30570,7 @@
     },
     {
       "word": "treacherous",
+      "part_of_speech": "adjective",
       "definition": "Guilty of or involving betrayal or deception, or presenting hidden or unpredictable dangers.",
       "clues": [
         {
@@ -29756,6 +30606,7 @@
     },
     {
       "word": "baneful",
+      "part_of_speech": "adjective",
       "definition": "Harmful or destructive to a corporate culture or strategy.",
       "clues": [
         {
@@ -29791,6 +30642,7 @@
     },
     {
       "word": "fickle",
+      "part_of_speech": "adjective",
       "definition": "Changing frequently, especially as regards one's loyalties, interests, or affection.",
       "clues": [
         {
@@ -29826,6 +30678,7 @@
     },
     {
       "word": "exacting",
+      "part_of_speech": "adjective",
       "definition": "Making great demands on one's skill, attention, or other resources.",
       "clues": [
         {
@@ -29861,6 +30714,7 @@
     },
     {
       "word": "disputatious",
+      "part_of_speech": "adjective",
       "definition": "Fond of causing heated arguments.",
       "clues": [
         {
@@ -29896,6 +30750,7 @@
     },
     {
       "word": "scion",
+      "part_of_speech": "noun",
       "definition": "A descendant of a notable family or one with a long lineage.",
       "clues": [
         {
@@ -29931,6 +30786,7 @@
     },
     {
       "word": "recusant",
+      "part_of_speech": "adjective",
       "definition": "Refusing to submit to an authority or to comply with a regulation.",
       "clues": [
         {
